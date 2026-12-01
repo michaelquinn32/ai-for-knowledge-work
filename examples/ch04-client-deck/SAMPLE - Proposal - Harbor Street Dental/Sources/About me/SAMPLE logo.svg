@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="64" viewBox="0 0 240 64">
+  <rect x="0" y="8" width="48" height="48" rx="10" fill="#1B2A41"/>
+  <text x="24" y="41" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="bold" fill="#FFFFFF" text-anchor="middle">SE</text>
+  <text x="60" y="30" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="bold" fill="#1B2A41">Sam Ellery</text>
+  <text x="60" y="50" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#2B2B2B">Operations</text>
+</svg>
