@@ -1,0 +1,6 @@
+# SAMPLE DATA for the book "AI for Knowledge Work". Fictional; not a real agreement.
+service,unit,agreed_rate_usd
+Monthly bookkeeping,month,1200
+Payroll processing,pay run,250
+Quarterly tax filing,quarter,900
+Ad hoc advisory,hour,180
