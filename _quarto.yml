@@ -16,9 +16,16 @@ book:
   cover-image-alt: "Cover of AI for Knowledge Work by Michael Quinn"
   search: true
   description: "A practical guide to delegating real work to AI agents, for professionals outside software engineering."
-  image: cover.jpg
-  open-graph: true
-  twitter-card: true
+  image: social-card.jpg
+  image-alt: "AI for Knowledge Work by Michael Quinn: a practical guide to delegating real work to AI agents"
+  open-graph:
+    locale: en_US
+    image: social-card.jpg
+    image-width: 1200
+    image-height: 630
+  twitter-card:
+    image: social-card.jpg
+    card-style: summary_large_image
   favicon: favicon.png
   chapters:
     - part: "Front matter"
@@ -48,3 +55,5 @@ format:
     number-depth: 2
     link-external-newwindow: true
     include-after-body: sidebar.html
+    include-in-header: social-meta.html
+    canonical-url: true
