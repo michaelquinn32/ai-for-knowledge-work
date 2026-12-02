@@ -1,3 +1,7 @@
+---
+subtitle: "Introduction"
+---
+
 # The future is management {.unnumbered}
 
 Think of a piece of work you would like to do properly: a report bringing together several sources, an analysis worth testing or an explanation your colleagues keep asking for. Your time and attention are limited. You can only concentrate on one thing, so you have to choose what gets done. Useful work remains undone.

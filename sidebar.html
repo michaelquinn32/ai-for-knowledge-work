@@ -1,0 +1,36 @@
+<script>
+// Sidebar additions that Quarto's book layout can't express in _quarto.yml.
+(function () {
+  var menu = document.querySelector("#quarto-sidebar .sidebar-menu-container > ul");
+  if (!menu) return;
+
+  // Front matter gets lowercase Roman numerals, the print convention, so its titles
+  // line up with the numbered chapters below.
+  var roman = ["i", "ii", "iii", "iv", "v"];
+  var first = menu.querySelector(".sidebar-item-section .sidebar-section");
+  if (first) {
+    first.querySelectorAll(".sidebar-link .menu-text").forEach(function (el, n) {
+      if (el.querySelector(".chapter-number")) return;
+      var title = el.textContent.trim();
+      el.innerHTML = '<span class="chapter-number"></span>&nbsp; <span class="chapter-title"></span>';
+      el.querySelector(".chapter-number").textContent = roman[n] || "";
+      el.querySelector(".chapter-title").textContent = title;
+    });
+  }
+
+  // Planned parts, shown as plain text until they are published.
+  var planned = [
+    "Part II: The work loop and workflows",
+    "Part III: Advanced workflows",
+    "Part IV: Case studies",
+    "Conclusion"
+  ];
+  planned.forEach(function (name) {
+    var li = document.createElement("li");
+    li.className = "sidebar-item sidebar-item-planned";
+    li.innerHTML = '<span class="planned"><span class="menu-text"></span><span class="soon">Coming soon</span></span>';
+    li.querySelector(".menu-text").textContent = name;
+    menu.appendChild(li);
+  });
+})();
+</script>

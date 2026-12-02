@@ -1,0 +1,6 @@
+---
+title: "Page not found"
+---
+
+That page doesn't exist, or it moved. Try the [table of contents](index.qmd) or the
+search box.

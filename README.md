@@ -24,4 +24,5 @@ All sample data is fictional. No real supplier, client or agreement is described
 ## License
 
 The book's text, figures and screenshots: [CC BY-NC-ND 4.0](LICENSE-text.md). The sample
-files and build files: [MIT](LICENSE).
+files and build files: [MIT](LICENSE). The cover photo is by Dan Quinn, used with permission, and
+isn't covered by either license.

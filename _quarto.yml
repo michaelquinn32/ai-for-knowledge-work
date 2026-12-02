@@ -12,18 +12,27 @@ book:
   site-url: https://ai-for-knowledge-work.com
   repo-url: https://github.com/michaelquinn32/ai-for-knowledge-work
   repo-actions: [issue]
-  cover-image: cover.svg
+  cover-image: cover.jpg
   cover-image-alt: "Cover of AI for Knowledge Work by Michael Quinn"
   search: true
+  description: "A practical guide to delegating real work to AI agents, for professionals outside software engineering."
+  image: cover.jpg
+  open-graph: true
+  twitter-card: true
+  favicon: favicon.png
   chapters:
-    - index.qmd
-    - introduction.qmd
+    - part: "Front matter"
+      chapters:
+        - index.qmd
+        - text: "Introduction: The future is management"
+          href: introduction.qmd
     - part: "Part I: Core concepts"
       chapters:
         - key-concepts.qmd
         - software-engineering.qmd
         - not-just-a-chat-app.qmd
   page-footer:
+    border: true
     left: "© 2026 Michael Quinn. Text licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); sample files MIT."
     right: "[msquinn.com](https://msquinn.com)"
 
@@ -33,5 +42,9 @@ format:
   html:
     theme: [cosmo, theme.scss]
     toc: true
-    number-depth: 1
+    toc-title: "On this page"
+    grid:
+      body-width: 720px
+    number-depth: 2
     link-external-newwindow: true
+    include-after-body: sidebar.html

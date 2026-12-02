@@ -1,10 +1,11 @@
 # Welcome {.unnumbered}
 
 This is the website for *AI for Knowledge Work*, a book about delegating real work to AI
-agents. It's for professionals outside software engineering: analysts, consultants,
-lawyers, accountants and anyone else whose job is producing and checking documents. It
-borrows the habits software engineering built for exactly this kind of work, such as
-scoping a task, keeping a record and reviewing what comes back, and adapts them to yours.
+agents. It borrows from software engineering, the first field AI agents transformed.
+Software teams already had habits for this kind of work: scoping a task, keeping a record
+and reviewing what comes back. But this book focuses on
+the work of professionals outside software engineering: analysts, consultants, lawyers,
+accountants and anyone else whose job is producing and checking documents.
 
 The book is free to read here, and always will be.
 
@@ -18,7 +19,8 @@ is complete, it will also be available on Leanpub.
 ## How it was written
 
 I wrote this book with AI agents, the same way it recommends you work: agents drafted and
-researched, and I set the direction, reviewed every chapter and made the decisions. The
+researched, and I set the direction, reviewed every chapter and made the decisions. I take
+full accountability for every word in it. The
 [Introduction](introduction.qmd) explains why that makes the book an example of its own
 argument.
 
@@ -49,3 +51,6 @@ The text of this book is licensed under the [Creative Commons
 Attribution-NonCommercial-NoDerivatives 4.0 International
 License](https://creativecommons.org/licenses/by-nc-nd/4.0/). The sample files are
 licensed under the [MIT License](https://github.com/michaelquinn32/ai-for-knowledge-work/blob/main/LICENSE).
+
+The cover photo of Titcomb Basin, in the Wind River Range of Wyoming, is by Dan Quinn,
+used with permission. It isn't covered by either license.
