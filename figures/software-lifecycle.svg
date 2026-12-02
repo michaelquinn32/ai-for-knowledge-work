@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 85 1000 405" width="1000" height="405" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>The software development lifecycle</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/>
+    </marker>
+    </defs>
+
+  <rect width="1000" height="490" fill="#ffffff"/>
+
+  <!-- Inner loop region -->
+  <rect x="335" y="100" width="330" height="315" rx="6" fill="#f4f6f7" stroke="#d9dde1" stroke-width="1.5" stroke-dasharray="7 6"/>
+  <text x="500" y="126" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle" fill="#087b82">INNER LOOP · HOURS TO DAYS</text>
+
+  <!-- Outer loop nodes -->
+  <g>
+    <rect x="20" y="236" width="130" height="58" rx="6" fill="#eef1f2" stroke="#5b6168" stroke-width="1.6"/>
+    <rect x="180" y="236" width="130" height="58" rx="6" fill="#eef1f2" stroke="#5b6168" stroke-width="1.6"/>
+    <rect x="690" y="236" width="130" height="58" rx="6" fill="#eef1f2" stroke="#5b6168" stroke-width="1.6"/>
+    <rect x="850" y="236" width="130" height="58" rx="6" fill="#eef1f2" stroke="#5b6168" stroke-width="1.6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="85" y="261" font-size="16" font-weight="700" fill="#1e1e1e">Plan</text>
+    <text x="85" y="280" font-size="12" fill="#5b6168">tickets</text>
+    <text x="245" y="261" font-size="16" font-weight="700" fill="#1e1e1e">Design</text>
+    <text x="245" y="280" font-size="12" fill="#5b6168">design documents</text>
+    <text x="755" y="261" font-size="16" font-weight="700" fill="#1e1e1e">Release</text>
+    <text x="755" y="280" font-size="12" fill="#5b6168">ship to users</text>
+    <text x="915" y="261" font-size="16" font-weight="700" fill="#1e1e1e">Monitor</text>
+    <text x="915" y="280" font-size="12" fill="#5b6168">watch and fix</text>
+  </g>
+
+  <!-- Inner loop nodes -->
+  <g>
+    <rect x="420" y="141" width="160" height="60" rx="6" fill="#1e1e1e"/>
+    <rect x="343" y="240" width="114" height="52" rx="6" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.6"/>
+    <rect x="445" y="336" width="110" height="52" rx="6" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.6"/>
+    <rect x="543" y="240" width="114" height="52" rx="6" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="500" y="167" font-size="17" font-weight="700" fill="#ffffff">Write code</text>
+    <text x="500" y="187" font-size="12" fill="#c7ccd1">the scarce skill</text>
+    <text x="400" y="263" font-size="15" font-weight="700" fill="#1e1e1e">Test</text>
+    <text x="400" y="281" font-size="11.5" fill="#087b82">automatic checks</text>
+    <text x="500" y="359" font-size="15" font-weight="700" fill="#1e1e1e">Review</text>
+    <text x="500" y="377" font-size="11.5" fill="#087b82">pull request</text>
+    <text x="600" y="263" font-size="15" font-weight="700" fill="#1e1e1e">Merge</text>
+    <text x="600" y="281" font-size="11.5" fill="#087b82">version history</text>
+  </g>
+
+  <!-- Arrows -->
+  <g stroke="#5b6168" stroke-width="1.8" fill="none" marker-end="url(#arrow)">
+    <!-- outer flow -->
+    <line x1="152" y1="265" x2="176" y2="265"/>
+    <path d="M312,252 C352,252 372,172 414,172"/>
+    <line x1="659" y1="266" x2="686" y2="266"/>
+    <line x1="822" y1="265" x2="846" y2="265"/>
+    <path d="M915,296 V448 H85 V300"/>
+    <!-- inner loop -->
+    <path d="M440,203 Q400,214 400,236"/>
+    <path d="M404,294 Q410,352 441,360"/>
+    <path d="M559,360 Q592,350 596,296"/>
+    <path d="M602,238 Q604,200 584,188"/>
+  </g>
+
+  <!-- Outer loop label -->
+  <text x="500" y="472" font-size="12" font-weight="700" letter-spacing="2" text-anchor="middle" fill="#087b82">OUTER LOOP · WEEKS TO MONTHS: LEARN FROM WHAT HAPPENED, PLAN THE NEXT CHANGE</text>
+</svg>

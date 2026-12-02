@@ -1,0 +1,17 @@
+# AI for Knowledge Work
+
+> A free book by Michael Quinn on delegating knowledge work to AI agents,
+> using the habits software engineering built for it. Published in batches.
+
+Each chapter is available as plain Markdown, ready to load into your own tools.
+
+## Chapters
+
+- [The future is management](https://ai-for-knowledge-work.com/md/introduction.md)
+- [Key concepts: the modern agent in plain terms](https://ai-for-knowledge-work.com/md/key-concepts.md)
+- [What happened to software engineering](https://ai-for-knowledge-work.com/md/software-engineering.md)
+- [Not just a chat app](https://ai-for-knowledge-work.com/md/not-just-a-chat-app.md)
+
+## Optional
+
+- [Sample files for the exercises](https://github.com/michaelquinn32/ai-for-knowledge-work/tree/main/examples)

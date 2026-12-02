@@ -1,7 +1,12 @@
 # AI for Knowledge Work
 
-Companion material for the book *AI for Knowledge Work* by Michael Quinn. This
-repository holds only what the book publishes for readers to use.
+The published chapters of *AI for Knowledge Work* by Michael Quinn, and the sample
+files for its exercises. Read the book at
+[ai-for-knowledge-work.com](https://ai-for-knowledge-work.com).
+
+The chapters here are generated from the book's private working repository and rendered
+with [Quarto](https://quarto.org). To report a mistake, open an issue rather than a pull
+request.
 
 ## Examples
 
@@ -18,4 +23,5 @@ All sample data is fictional. No real supplier, client or agreement is described
 
 ## License
 
-[MIT](LICENSE).
+The book's text, figures and screenshots: [CC BY-NC-ND 4.0](LICENSE-text.md). The sample
+files and build files: [MIT](LICENSE).

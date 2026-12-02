@@ -1,0 +1,10 @@
+/*-- scss:defaults --*/
+// Colors and type from the author's design system (print theme).
+$font-family-sans-serif: "Liberation Sans", Arimo, Arial, sans-serif;
+$body-color: #33373b;
+$headings-color: #1e1e1e;
+$link-color: #087b82;
+$primary: #087b82;
+
+/*-- scss:rules --*/
+.callout-note { border-left-color: #00adb5 !important; }

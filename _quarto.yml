@@ -1,0 +1,37 @@
+project:
+  type: book
+  output-dir: _site
+  resources:
+    - CNAME
+    - llms.txt
+    - md/*.md
+
+book:
+  title: "AI for Knowledge Work"
+  author: "Michael Quinn"
+  site-url: https://ai-for-knowledge-work.com
+  repo-url: https://github.com/michaelquinn32/ai-for-knowledge-work
+  repo-actions: [issue]
+  cover-image: cover.svg
+  cover-image-alt: "Cover of AI for Knowledge Work by Michael Quinn"
+  search: true
+  chapters:
+    - index.qmd
+    - introduction.qmd
+    - part: "Part I: Core concepts"
+      chapters:
+        - key-concepts.qmd
+        - software-engineering.qmd
+        - not-just-a-chat-app.qmd
+  page-footer:
+    left: "© 2026 Michael Quinn. Text licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); sample files MIT."
+    right: "[msquinn.com](https://msquinn.com)"
+
+lang: en
+
+format:
+  html:
+    theme: [cosmo, theme.scss]
+    toc: true
+    number-depth: 1
+    link-external-newwindow: true

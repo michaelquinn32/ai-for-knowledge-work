@@ -1,0 +1,51 @@
+# Welcome {.unnumbered}
+
+This is the website for *AI for Knowledge Work*, a book about delegating real work to AI
+agents. It's for professionals outside software engineering: analysts, consultants,
+lawyers, accountants and anyone else whose job is producing and checking documents. It
+borrows the habits software engineering built for exactly this kind of work, such as
+scoping a task, keeping a record and reviewing what comes back, and adapts them to yours.
+
+The book is free to read here, and always will be.
+
+## Status
+
+The book is a work in progress, published in batches. The first batch is the
+[Introduction](introduction.qmd) and Part I, which covers the core concepts and ends with
+your first piece of delegated work. Part II, the working method, comes next. Once the book
+is complete, it will also be available on Leanpub.
+
+## How it was written
+
+I wrote this book with AI agents, the same way it recommends you work: agents drafted and
+researched, and I set the direction, reviewed every chapter and made the decisions. The
+[Introduction](introduction.qmd) explains why that makes the book an example of its own
+argument.
+
+## Use it with your own tools
+
+Every chapter is also available as plain Markdown, listed in
+[`llms.txt`](llms.txt), so you can load the book into your own agent and ask it
+questions. The sample files for the exercises are in the book's
+[GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work/tree/main/examples).
+
+## About the author
+
+Michael Quinn is the Head of Engineering at [Delphos Labs](https://www.delphoslabs.com).
+Before Delphos Labs, he spent nearly nine years at Google working on AI, internal systems
+and data quality. He writes about AI and knowledge work at
+[msquinn.com](https://msquinn.com).
+
+This is a personal project. It isn't published or endorsed by Delphos Labs.
+
+## Feedback
+
+Found a mistake, or have a question? [Open an issue](https://github.com/michaelquinn32/ai-for-knowledge-work/issues)
+on GitHub.
+
+## License
+
+The text of this book is licensed under the [Creative Commons
+Attribution-NonCommercial-NoDerivatives 4.0 International
+License](https://creativecommons.org/licenses/by-nc-nd/4.0/). The sample files are
+licensed under the [MIT License](https://github.com/michaelquinn32/ai-for-knowledge-work/blob/main/LICENSE).

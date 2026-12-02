@@ -1,0 +1,82 @@
+# The future is management
+
+Think of a piece of work you would like to do properly: a report bringing together several sources, an analysis worth testing or an explanation your colleagues keep asking for. Your time and attention are limited. You can only concentrate on one thing, so you have to choose what gets done. Useful work remains undone.
+
+AI agents change that calculation because they can work in parallel in ways you cannot. Several agents can work on different parts of one task while others move separate projects forward. Given the relevant files and tools, they can prepare work you can inspect, question and send back for revision. Your ability to direct that work becomes more important: choosing worthwhile assignments, supplying their context and judging the results. Those are management responsibilities, even when nobody has a management title.
+
+These technologies have transformed software engineering, offering a preview of the future of knowledge work. At Delphos Labs, I am the Head of Engineering, which makes me a manager, a data scientist and a software engineer at once. Multiple roles are the norm at a startup like mine, and in heavily agentic work like mine. Each day I manage several parallel streams of work, with agents doing much of the coding while I scope assignments and review results.
+
+While software engineering continues to evolve, other fields will soon see a similar transformation. I expect the work itself to be reorganized, not simply handed a chatbot: an accountant's assignments, working documents and collaboration can all be rebuilt around agents. This will make all of these fields much more like software engineering is today. To adapt Marc Andreessen's old refrain, software *engineering* is eating the world of work.[^andreessen]
+
+But this is not primarily a book for software engineers; plenty of those books already exist. This one is for data scientists, writers, financial professionals, accountants, lawyers, consultants and other knowledge workers starting to see the possibilities. The pace can be intimidating, and being asked to work like a software engineer may be unappealing. But I'm here to tell you that there is an enormous benefit waiting for you on the other side of this transition. You should not have to adopt an industry's identity to use its ideas. Directing agents can make you more ambitious about the projects you undertake and the value you contribute, and it gives you room to rethink how you work.
+
+## The design document in three days
+
+What agents make possible helps explain software engineering's eagerness to adopt them. But I want to start with an example that does not require you to understand a program: drafting a design document.
+
+A design document is the plan a team reviews before it builds anything. In January 2026, I produced a design document of more than a hundred pages in about three days. Based on earlier projects, I would have expected two or three weeks, and the result met the quality bar I needed.[^design-doc] I described it afterward as a high point of my career.
+
+AI did the drafting; I managed the process. I was the document's accountable owner, responsible for its direction, acceptance and use, rather than the person composing its sentences.
+
+We will explore this process throughout the book. The document brought together existing software, meeting discussions and earlier decisions, while agreeing with a slide deck and an implementation plan. I supplied sources as we needed them, and we worked within subsections I could inspect. Recognizing where the argument went wrong and keeping the materials consistent became the center of my job. I was deeply involved, but I was spending that involvement differently.
+
+Before Delphos Labs, I spent nearly nine years at Google working on AI, internal systems and data quality. My later work focused on obtaining and evaluating data for AI products, leading a data science team that consulted across Gemini, Cloud and Assistant.[^bio] Before that, I studied statistics, worked as a statistician at State Farm and worked in education and international development in Kazakhstan. I have often helped others bridge the gap between software engineering practices and their own fields, and I know what it feels like to be handed an engineer's tools for a job that isn't engineering.
+
+## This is an AI-written book
+
+The book you are reading is being written with AI, and this is a process I have grown ever more comfortable with. Almost everything I have published since 2025 has had some form of AI support. My blog, [msquinn.com/blog](https://www.msquinn.com/blog/), has become a testing ground for both the ideas here and the process of developing them. I am proud of what I have learned, and I think I have become a better writer through it.
+
+An agent works from my published writing, research notes and chapter plans, with guidance about voice, evidence and the intended reader. It drafts sections for us to discuss; I challenge the argument, ask it to investigate and sometimes realize I meant something different. What I value most is how tight that feedback loop becomes. A half-formed objection goes into a comment, and the next draft arrives while I'm still thinking about the problem. Revision can change the question as well as the answer.
+
+Not everyone thinks this is a good way to write. The writer Erich Grunewald argues that composing prose is itself how you discover what you think, so delegating the drafting can remove something important even when you edit afterward.[^grunewald] I take that objection seriously. The writing chapter makes the case for drafting as a collaboration, and shows what it asks of the editor.
+
+That partnership does not transfer responsibility. The experiences are mine, the arguments are mine to accept or reject and I remain responsible for the result. You should not expect a lower standard because an agent helped produce the words. This book is itself an example of the kind of agentic work I advocate; judge it on its merits, not as proof that this way of writing beats every other.
+
+## Room to do more
+
+Management has acquired a bad reputation among people who love doing their work. Moving into leadership can feel like trading an activity you mastered for meetings and unfamiliar responsibilities. Linda Hill of Harvard Business School describes the transition as demanding even for gifted performers.[^management] But managing agents makes the opportunity unusually personal: you are expanding your own ability to create.
+
+Music producer Rick Rubin's *The Way of Code* celebrates that opening for creativity, with artifacts readers can modify using AI.[^rubin] But building something you could not previously make presents a new question: how do you know whether it is good? Software engineering's answer, its standards of testing and review, is what makes that creative freedom useful for work other people must rely on, and Chapter 2 shows how it works.
+
+The central skills are delegation, task design and review. By task design, I mean turning an intention into an assignment someone can complete: choosing its scope, dividing work that is too large and deciding what finished means. Review includes deciding which checks can run automatically, when a result needs serious criticism and when an agent should stop and ask you. It cannot mean inserting another approval into every small step; that would consume the attention you hoped to free.
+
+Your professional experience helps you recognize a missing exception or an irrelevant answer, but approval alone is not enough. In one Anthropic experiment, experts' decisions shifted toward preferences secretly assigned to their agents.[^judgment] That risk applies to my own drafting too. It comes from not paying attention; knowing the pull exists, and making a practice of resisting it, keeps my own decisions in front. We need the work to expose important choices while they can still be discussed, not merely offer polished results for our assent.
+
+## Why I am writing this
+
+I am writing partly because I want to get better at this, including beyond software. A book gives me a reason to study other people's methods and learn how their professions work. At Google, new employees are called Nooglers; I remember discovering how much I had to learn about unfamiliar systems. Learning how to get up to speed remained useful long after particular lessons became obsolete. AI keeps putting me back in that position, and I find it invigorating.
+
+But I also believe in what this is unlocking for knowledge workers like you. At our startup, we are constantly surprised by the pleasure of simply being able to create: turning an idea into something we can use, discuss and improve. I believe AI adoption can and should have a hugely positive impact far beyond technology companies. More people should have that opportunity to explore and grow.
+
+## Learning the new job
+
+What carries over from software is a set of habits, not a toolkit, and the standards must fit each profession. Building better feedback for knowledge work is one of this book's central challenges.
+
+The book runs in four parts, and each one leans on the last. Part I covers the core concepts: what an agent is, why software engineering changed first and how to set up the tools you'll use. It ends with your first piece of delegated work.
+
+Part II is the working method. It names the loop under almost all knowledge work and runs it on a realistic client deliverable and on this book itself. Then it takes the two ends of the loop that stay yours: giving the agent what it needs to know, written down once so it can be reused, and reviewing what comes back.
+
+Part III takes the loop further, from agents that review one another's work to many agents running at once and whole organizations working this way. Part IV applies it all to professional case studies, and I will distinguish proposed approaches from completed engagements. It closes with a different type of agent.
+
+My aim is for you to leave with a way to put agents to work on something you care about, improve the arrangement through experience and take on more when you are ready. Let's get started.
+
+[^design-doc]: Michael Quinn, ["The Knowledge Stack: Claude Cowork and the Future of AI Work"](https://msquinn.com/blog/2026/01/17/knowledge-stack/), 17 January 2026. The timing and quality assessment are my account of this project, not a controlled productivity comparison.
+
+[^grunewald]: Erich Grunewald, ["Why You Should Almost Never Use AI to Write Anything Substantive"](https://www.erichgrunewald.com/posts/why-i-think-you-should-almost-never-use-ai-to-write-anything-substantive/), 6 August 2026.
+
+[^judgment]: Amaç Herdağdelen, Hailey Joren and Alex Tamkin, ["How AI agents shape experts' judgment calls"](https://www.anthropic.com/research/agents-judgment-calls), 27 October 2026. The experiment used one task and deliberately strengthened the agents' preferences; it does not establish a general rate of deferral in ordinary work.
+
+[^bio]: Michael Quinn, ["Why me?"](https://msquinn.com/about-me/).
+
+
+
+
+
+[^andreessen]: Marc Andreessen, ["Why Software Is Eating the World"](https://a16z.com/why-software-is-eating-the-world/), 20 August 2011. The extension to software engineering and knowledge work is my adaptation.
+
+[^management]: Linda A. Hill, ["Becoming the Boss"](https://hbr.org/2007/01/becoming-the-boss), *Harvard Business Review*, January 2007.
+
+[^rubin]: Rick Rubin, [*The Way of Code*](https://www.thewayofcode.com/), official project description: "The Timeless Art of Vibe Coding," with artifacts that can be creatively modified using AI.
+
+
+

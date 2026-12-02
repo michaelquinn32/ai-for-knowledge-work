@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2400" viewBox="0 0 1600 2400" font-family="Liberation Sans, Arimo, Arial, sans-serif">
+  <!-- Temporary cover until the author's photo fills the top half. -->
+  <rect width="1600" height="2400" fill="#1e1e1e"/>
+  <rect x="140" y="1340" width="180" height="12" fill="#00adb5"/>
+  <text x="140" y="1560" fill="#ffffff" font-size="190" font-weight="700">AI for</text>
+  <text x="140" y="1770" fill="#ffffff" font-size="190" font-weight="700">Knowledge</text>
+  <text x="140" y="1980" fill="#ffffff" font-size="190" font-weight="700">Work</text>
+  <text x="140" y="2240" fill="#c7ccd1" font-size="64">Michael Quinn</text>
+</svg>
