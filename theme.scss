@@ -124,7 +124,9 @@ $toc-pad: 0.2rem 0 0.2rem 0.65rem;
 #quarto-sidebar .chapter-title { flex: 1; }
 
 // ---- Titles and headings ----
-#title-block-header { margin-bottom: 2.25rem; }
+// Quarto zeroes the title block's bottom margin with `body.nav-sidebar #title-block-header`,
+// so the gap needs that selector to take effect.
+body.nav-sidebar #title-block-header { margin-block-end: 2.5rem; }
 h1.title, .quarto-title h1 { font-weight: 800; letter-spacing: -0.01em; line-height: 1.15; }
 // Chapter number in the title shown in grey, as in the bs4_book style.
 .quarto-title h1 .chapter-number, h2 .header-section-number { color: #9aa0a6; font-weight: 600; }
@@ -148,7 +150,15 @@ h4 { margin-top: 1.75rem; font-weight: 700; }
 // Welcome page: title and description on top. The author is on the cover, so the
 // author line isn't repeated here.
 #title-block-header .quarto-title-meta { display: none !important; }
-#title-block-header .description { color: $text-muted; font-size: 1.15rem; line-height: 1.5; }
+// The description reads as a subtitle: heading typeface, lighter weight, clear of the title.
+#title-block-header.quarto-title-block.default .description {
+  margin-top: 0.9rem;
+  font-family: $headings-font-family;
+  font-weight: 500;
+  color: $text-muted;
+  font-size: 1.2rem;
+  line-height: 1.45;
+}
 // The "Welcome" heading stays for the sidebar and screen readers, but isn't shown under
 // the book title.
 #welcome > h1 {
@@ -163,6 +173,10 @@ h4 { margin-top: 1.75rem; font-weight: 700; }
 .quarto-cover-image { max-width: 46%; }
 
 @media (max-width: 767.98px) {
+  // At 2.6rem a chapter title takes three or four lines on a phone and crowds the page.
+  h1.title, .quarto-title h1 { font-size: 2.1rem; }
+  #title-block-header.quarto-title-block.default .description { font-size: 1.1rem; }
+  body.nav-sidebar #title-block-header { margin-block-end: 2rem; }
   .quarto-cover-image {
     float: none;
     display: block;
