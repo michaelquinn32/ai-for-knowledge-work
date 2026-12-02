@@ -45,6 +45,9 @@ book:
 
 lang: en
 
+filters:
+  - callouts.lua
+
 format:
   html:
     theme: [cosmo, theme.scss]

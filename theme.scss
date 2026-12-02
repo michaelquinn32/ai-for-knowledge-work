@@ -173,6 +173,26 @@ h4 { margin-top: 1.75rem; font-weight: 700; }
 
 // ---- Callouts and footer ----
 .callout .callout-body-container { font-size: 1rem; }
+
+// Callout kinds (callouts.lua sets the kind from the title's label). Colors follow the
+// design system: teal for the lesson, amber for tips, ink and slate for the rest.
+$callout-kinds: (
+  "default": (#6b7178, #f4f6f7),
+  "lesson":  (#00adb5, #e3f6f7),
+  "case":    (#1e1e1e, #eef1f2),
+  "client":  (#5b6168, #f4f6f7),
+  "tip":     (#e0902f, #fdf1e1),
+  "note":    (#087b82, #ffffff),
+  "warning": (#8f5a12, #fdf1e1),
+);
+@each $kind, $c in $callout-kinds {
+  .callout.callout-kind-#{$kind} {
+    border-left-color: nth($c, 1) !important;
+    .callout-header { background-color: nth($c, 2) !important; }
+  }
+}
+.callout.callout-kind .callout-title-container { font-weight: 700; }
+.callout-emoji { font-size: 1.1em; margin-right: 0.15em; }
 .nav-footer { max-width: 1100px; margin: 0 auto; font-size: 0.85rem; }
 
 // ---- Phone: keep the breadcrumb on one line ----
