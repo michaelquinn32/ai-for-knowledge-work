@@ -62,6 +62,8 @@ Part II is the working method. It names the loop under almost all knowledge work
 
 Part III takes the loop further, from agents that review one another's work to many agents running at once and whole organizations working this way. Part IV applies it all to professional case studies, and I will distinguish proposed approaches from completed engagements. It closes with a different type of agent.
 
+You can try the work as you read. Wherever a chapter runs an example, the sample files are in the book's [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work), ready to download and run with your own agent.
+
 My aim is for you to leave with a way to put agents to work on something you care about, improve the arrangement through experience and take on more when you are ready. Let's get started.
 
 [^design-doc]: Michael Quinn, ["The Knowledge Stack: Claude Cowork and the Future of AI Work"](https://msquinn.com/blog/2026/01/17/knowledge-stack/), 17 January 2026. The timing and quality assessment are my account of this project, not a controlled productivity comparison.

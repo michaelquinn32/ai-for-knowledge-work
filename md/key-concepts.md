@@ -1,17 +1,21 @@
 # Key concepts: the modern agent in plain terms
 
-Take the kind of report the Introduction opened with. Suppose you need a two-page update for a client. The material is scattered across meeting notes, a budget spreadsheet and last month's approved report. You need to explain what changed, distinguish decisions from proposals and identify questions that still need an answer. It's an ordinary assignment, but doing it properly means more than summarizing three documents.
+The point of this chapter is to establish common terms for the rest of the book, especially if you have mostly encountered AI through a chat box. More experienced readers can skim familiar ground, though agreeing on what we mean by a tool, a skill or a workflow will still be useful. Later chapters deepen these ideas; here, we'll see how they fit together through one ordinary piece of work.
 
-If you already use Claude or ChatGPT, you might paste the notes into a conversation and ask for a draft. But push the idea further. What if the assistant ran on a monthly schedule, searched the relevant notes, email and Slack conversations, then brought you an update with its unresolved questions? You could comment on the draft, have it work through your feedback and, once you approved the result, let it circulate the finished report.
+::: {.callout-note title="Sam's practice: meet Sam"}
+Sam Ellery is a fictional consultant who helps small practices sort out intake, scheduling and billing. You'll see a lot of Sam's work in this book, starting with the monthly client update below and growing from there. Whenever Sam works with an agent in a later chapter, I ran the work myself on sample files in the book's [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work), so you can run it too, with your own details in place of Sam's.
+:::
 
-You could delegate the work. You could manage the process.
+Take the kind of report the Introduction opened with. Sam owes a client a two-page monthly update. The material is scattered across meeting notes, a budget spreadsheet and last month's approved report. Sam needs to explain what changed, distinguish decisions from proposals and identify questions that still need an answer. It's an ordinary assignment, but doing it properly means more than summarizing three documents.
 
-This thought exercise gives us a way into the components that make such an outcome possible. The point of this chapter is to establish common terms for the rest of the book, especially if you have mostly encountered AI through a chat box. More experienced readers can skim familiar ground, though agreeing on what we mean by a tool, a skill or a workflow will still be useful. Later chapters deepen these ideas; here, let's see how they fit together.
+A regular user of Claude or ChatGPT might paste the notes into a conversation and ask for a draft. But push the idea further. What if the assistant ran on a monthly schedule, searched the relevant notes, email and Slack conversations, then brought Sam an update with its unresolved questions? Sam could comment on the draft, have it work through the feedback and, once satisfied, let it circulate the finished report.
+
+Sam could delegate the work and manage the process. So could you.
 
 ## Give it an assignment
 
-::: {.callout-note title="The client update: giving the assignment"}
-You give an assignment: prepare the report from this month's records and stop before sending it. The agent looks for last month's report, discovers a reference to a spending decision and retrieves the supporting notes. It can save what it finds, revise its plan and continue without asking you to type each next instruction. The surrounding application supplies the access and controls that let those steps happen.
+::: {.callout-note title="Sam's practice: giving the assignment"}
+Sam gives an assignment: prepare the report from this month's records and stop before sending it. The agent looks for last month's report, discovers a reference to a spending decision and retrieves the supporting notes. It can save what it finds, revise its plan and continue without asking Sam to type each next instruction. The surrounding application supplies the access and controls that let those steps happen.
 :::
 
 Most readers will be familiar with *prompting*: giving instructions or a question to the chat box. “Summarize these meeting notes” asks for a response to material you supplied; “prepare the client update” asks for a result that may require finding information and revising a document. Behind either request is a *model*, the trained system that interprets the input and generates a response. A large language model, often shortened to LLM, works with language and can help reason through an argument, draft prose or propose a calculation. The *application* around it manages the conversation, supplies information and determines which actions are available.
@@ -32,8 +36,8 @@ But autonomy isn't an obligation. You can design the report process to stop for 
 
 ## Bring the right material into reach
 
-::: {.callout-note title="The client update: gathering evidence"}
-You ask the agent to search this month's meeting notes, relevant email and Slack conversations, then compare them with the approved report and budget. The notes discuss a possible increase; the earlier report records a spending limit. You want the draft to explain that relationship and cite the supporting records, not invent a story that makes the two statements agree. The assignment now includes gathering evidence as well as arranging sentences.
+::: {.callout-note title="Sam's practice: gathering evidence"}
+Sam asks the agent to search this month's meeting notes, relevant email and Slack conversations, then compare them with the approved report and budget. The notes discuss a possible increase; the earlier report records a spending limit. Sam wants the draft to explain that relationship and cite the supporting records, not invent a story that makes the two statements agree. The assignment now includes gathering evidence as well as arranging sentences.
 :::
 
 A *tool* is a software operation the application makes available to the model. It can read a file, search a document collection, retrieve spreadsheet cells or save an edit; the model requests the operation and the software returns the result.[^tools] That's an important distinction: writing “I checked the budget” in a reply isn't the same as using a tool to inspect it. The value comes from bringing actual records and observations into the work.
@@ -66,8 +70,8 @@ Treat what the agent retrieves as evidence, too. A passage in an old email has n
 
 ## Make the next assignment easier
 
-::: {.callout-note title="The client update: next month"}
-You have established that the budget increase is provisional, so the decision note records that fact and points to the supporting spreadsheet. The reporting guidance says how to handle provisional figures in any month. When next month's update comes around, you face five familiar requirements:
+::: {.callout-note title="Sam's practice: next month"}
+Sam has established that the budget increase is provisional, so the decision note records that fact and points to the supporting spreadsheet. The reporting guidance says how to handle provisional figures in any month. When next month's update comes around, Sam faces five familiar requirements:
 
 1. Produce a two-page update for the reporting period.
 2. Use the approved notes, correspondence, budget and previous report.
@@ -75,7 +79,7 @@ You have established that the budget increase is provisional, so the decision no
 4. Cite the sources and flag unresolved discrepancies.
 5. Return a draft for review; circulate it only after approval.
 
-Rather than type those instructions every time, you save them behind a command called `/prepare-client-update`. The month and source location can change while the core requirements remain available.
+Rather than type those instructions every time, Sam saves them behind a command called `/prepare-client-update`. The month and source location can change while the core requirements remain available.
 :::
 
 Some of what the agent needs will change with every report; some should survive from one assignment to the next. Saving the draft, its sources and the decisions needed to continue creates *persistent state*: working material available after the current exchange ends. The application can summarize old conversations or start a fresh session, while the work remains somewhere both you and the agent can inspect. Not all of that state is memory, though. Most of it is the *workspace*: drafts, sources, scripts and records that the agent opens with its file tools when the work calls for them. From here on, this book uses *memory* in a narrower sense: the smaller part that the harness loads automatically when a session starts, so the agent begins with it instead of having to go looking.
@@ -108,14 +112,14 @@ You need not start from nothing. A *registry* is a directory of published extens
 
 ## Put the workflow to work
 
-::: {.callout-note title="The client update: a three-step workflow"}
+::: {.callout-note title="Sam's practice: a three-step workflow"}
 The report has three substantial steps:
 
 1. Fetch the information and record the sources and unresolved conflicts.
 2. Draft the update from that material, keeping proposals distinct from decisions.
 3. Validate the key figures against the budget and return discrepancies for correction.
 
-You can give each step to an appropriate worker, then have the completed draft presented for your review. When you comment, a revision step can retrieve those comments, address them and show what changed. Circulation follows your approval; the drafting agent does not decide for itself that the report is ready to send.
+Sam can give each step to an appropriate worker, then have the completed draft presented for review. When Sam comments, a revision step can retrieve those comments, address them and show what changed. Circulation follows Sam's approval; the drafting agent does not decide for itself that the report is ready to send.
 :::
 
 We now have a request, reusable knowledge and tools the agent can operate. A *workflow* organizes these into a sequence of work like the one above: gather information, draft, check and revise. It says how results move between steps, which steps can happen together and what must be finished before something else begins. The agent need not carry out every step itself.
@@ -134,8 +138,8 @@ Some feedback can be collected repeatedly. Store important reporting cases, such
 
 ## Run more than one
 
-::: {.callout-note title="The client update: several clients at once"}
-You have several client updates to prepare. Each gets its own source selection, draft and decision notes, and each follows the established reporting process. While one workflow gathers correspondence, another can validate figures and a third can bring you a draft. The shared procedure saves repeated setup; separate working material keeps one client's facts out of another's report.
+::: {.callout-note title="Sam's practice: several clients at once"}
+Sam has several client updates to prepare. Each gets its own source selection, draft and decision notes, and each follows the established reporting process. While one workflow gathers correspondence, another can validate figures and a third can bring Sam a draft. The shared procedure saves repeated setup; separate working material keeps one client's facts out of another's report.
 :::
 
 Once the workflow is useful, you can run another instance alongside it. Then four, perhaps ten, with some reports being drafted while others await comments or have their figures checked. *Parallelism* means work progressing at the same time, within one workflow or across many.
@@ -146,7 +150,7 @@ The work can multiply faster than your capacity to assess it. The programmer and
 
 Extra steps and workers can also cost money and add *latency*, the time spent waiting. If you want a clearer version of one sentence, ask for one. A recurring report has a stronger claim on reusable procedures, specialized workers and automatic checks than a disposable piece of wording.
 
-Our thought exercise now has a recognizable shape. Sources feed a durable draft; a saved request starts a procedure; workers gather, produce and check; your comments guide revisions and approval governs delivery. What began as a monthly writing chore can become an arrangement you direct, inspect and improve. Next, we'll look at why software engineering has so much to offer that arrangement, and which of its practices are worth borrowing.
+Put the pieces of the thought exercise together. Sources feed a durable draft; a saved request starts a procedure; workers gather, produce and check; your comments guide revisions and approval governs delivery. What began as a monthly writing chore can become an arrangement you direct, inspect and improve. Next, we'll look at why software engineering has so much to offer that arrangement, and which of its practices are worth borrowing.
 
 [^agents]: Anthropic, ["Building effective agents"](https://www.anthropic.com/engineering/building-effective-agents), 19 December 2024. Used for the tool-and-feedback model, not its dated product recommendations.
 

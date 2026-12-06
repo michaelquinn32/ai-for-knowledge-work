@@ -7,7 +7,7 @@
 local kinds = {
   { label = "The lesson:",        kind = "lesson",  emoji = "🎯" },
   { label = "Case study:",        kind = "case",    emoji = "📖" },
-  { label = "The client update:", kind = "client",  emoji = "💼" },
+  { label = "Sam's practice:",    kind = "client",  emoji = "💼" },
   { label = "Tip:",               kind = "tip",     emoji = "💡" },
   { label = "Note:",              kind = "note",    emoji = "📝" },
   { label = "Warning:",           kind = "warning", emoji = "⚠️" },
@@ -16,6 +16,8 @@ local default = { kind = "default", emoji = "📌" }
 
 local function classify(title)
   local text = title and pandoc.utils.stringify(title) or ""
+  -- Pandoc turns a straight apostrophe into a curly one; compare the straight form.
+  text = text:gsub("\u{2019}", "'")
   for _, k in ipairs(kinds) do
     if text:sub(1, #k.label):lower() == k.label:lower() then
       return k
