@@ -26,6 +26,10 @@ There was one ironic upside. Because I had to touch every section to get it into
 
 As for the copy-paste tax, the fix isn't a better prompt. It's giving the agent the files themselves, and that takes some setup.
 
+::: {.callout-note title="Sam's practice: why Sam sets up"}
+Picture Sam doing that invoice check in a chat window every month, pasting four files in and carrying a table back out. That chore is what finally gets Sam to set up properly, with the same five steps you're about to take.
+:::
+
 ## What you'll set up
 
 Here are the five setup steps you'll need to complete, each followed by why it matters.
@@ -158,6 +162,10 @@ When my run of the sample finished, the agent reported three discrepancies (Figu
 
 Now do the checking. Open the fee schedule and confirm the $900 rate. Add up invoice 1003's lines yourself. Make sure nothing in **Sources** changed. Each check takes a minute, and the point isn't distrust: the agent's summary is a claim, and the files are the evidence. Chapters 7 and 8 build checks like these into the work.
 
+::: {.callout-note title="Sam's practice: the same check, set up"}
+Set up, Sam's invoice check is the run above: one request, nothing to paste and a table waiting in **Drafts**. The checking is still Sam's.
+:::
+
 ## What you just unlocked
 
 ::: {.callout-note title="The lesson: the same box does much more than chat"}
@@ -176,7 +184,7 @@ Claude and ChatGPT can also run tasks on a schedule; in Claude, that's the **Sch
 Save the notes, sources and decisions you'll want again as files in your work folder. Keep them current.
 :::
 
-Your work folder is also where the agent learns what you already know. Say the client disputes the planning session on invoice 1003, and the bookkeeping firm agrees to drop it. The firm's confirmation belongs in **Sources**. A short, dated note in **Decisions** can say what was agreed, who confirmed it and where the confirmation lives. When next quarter's invoices arrive, the agent has an answer to start from and a way to check whether it still holds. A bare note saying "drop the planning fee" has the confidence of a rule without saying when it applies.
+Your work folder is also where the agent learns what you already know. Say Sam's client disputes the planning session on invoice 1003, and the bookkeeping firm agrees to drop it. The firm's confirmation belongs in **Sources**. A short, dated note in **Decisions** can say what was agreed, who confirmed it and where the confirmation lives. When next quarter's invoices arrive, the agent has an answer to start from and a way to check whether it still holds. A bare note saying "drop the planning fee" has the confidence of a rule without saying when it applies.
 
 The same layout works for the rest of your notes. A decision about one supplier belongs with that matter; guidance that applies across clients belongs in **Shared**. Don't start by sorting everything you've ever saved. Start with the notes you wish you'd had the last time you opened a piece of work.
 
