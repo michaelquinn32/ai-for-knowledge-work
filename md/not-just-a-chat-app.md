@@ -2,9 +2,11 @@
 
 I hope everyone reading this book has previously chatted with ChatGPT, Claude or Gemini. The great thing about these products is how simple they are: go to a website, type a question and you're ready to go.
 
-Sam, from Chapter 1, is working with ChatGPT on a client's invoices. The client's bookkeeping firm bills them every month, and three invoices are sitting in a folder next to the fee schedule both sides agreed. Sam could ask ChatGPT what a "pay run" is and paste the answer into an email. That's a question. Or Sam could ask for every invoice to be checked against the fee schedule, with a table of each charge that doesn't match. That's a piece of work. It spans four files, and in a chat window Sam is the one carrying each of them in and each answer back out.
+::: {.callout-note title="Sam's practice: a question or a piece of work"}
+Sam is checking a client's invoices with ChatGPT. The client's bookkeeping firm bills monthly, and three invoices sit in a folder next to the fee schedule both sides agreed. Asking ChatGPT what a "pay run" is takes one exchange; that's a question. Checking every invoice against the fee schedule and listing each charge that doesn't match is a piece of work. It spans four files, and in a chat window Sam carries each of them in and each answer back out.
+:::
 
-The second request is the kind of work this book is about, and you can start on it today. It takes some setup first. Claude and ChatGPT both have desktop apps that open a folder, work through a task for minutes at a time and save finished files where you can check them. In Chapter 2, we saw why software engineering got there first. This chapter covers those tools and the one-time setup that connects them to your own work. It's harder than opening a website, but you mostly do it once, and it pays you back every time after.
+Work like Sam's invoice check is what this book is about, and you can start on it today. It takes some setup first. Claude and ChatGPT both have desktop apps that open a folder, work through a task for minutes at a time and save finished files where you can check them. In Chapter 2, we saw why software engineering got there first. This chapter covers those tools and the one-time setup that connects them to your own work. It's harder than opening a website, but you mostly do it once, and it pays you back every time after.
 
 But first, I want to show you what working only in a chat app costs, even when it goes well. Then we'll set up in five steps, and once you've run your first real task, we'll look at what you've unlocked.
 
@@ -25,10 +27,6 @@ Getting the work back *into* the conversation was just as hard. As a chat grows,
 There was one ironic upside. Because I had to touch every section to get it into its final form, I kept reading, and I caught errors I would otherwise have missed. But that's a silver lining on a poor workflow. Modern desktop apps put the parts worth checking within easy reach: you can watch each step as the agent takes it, preview the files it creates and open the files themselves.[^review-tools] You don't need a chore to make you pay attention; you need the habit of looking, and we'll start building it in the next chapter.
 
 As for the copy-paste tax, the fix isn't a better prompt. It's giving the agent the files themselves, and that takes some setup.
-
-::: {.callout-note title="Sam's practice: why Sam sets up"}
-Picture Sam doing that invoice check in a chat window every month, pasting four files in and carrying a table back out. That chore is what finally gets Sam to set up properly, with the same five steps you're about to take.
-:::
 
 ## What you'll set up
 
