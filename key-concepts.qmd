@@ -24,7 +24,7 @@ Your prompt is only part of that arrangement. The application adds a prompt of i
 
 Plenty of applications now contain a model: a spreadsheet that suggests formulas, a search box that writes summaries. An *agent* is a particular kind of system. It uses a model, or several, as its reasoning engine and combines it with external tools, memory and a *control loop*: choose an action, inspect the result and use it to decide what happens next.[^agents] A tool performs an operation, such as reading a file; memory carries information from one step, or one session, to the next.
 
-The software that runs this cycle, manages working state and connects the model to tools and permissions is the *harness*. Think of a race car: the model is the engine; the harness supplies the chassis, steering and roll cage; the agent is the complete car making its way around the track. A strong engine matters, but it doesn't make a car.
+The software that runs this cycle, manages working state and connects the model to tools and permissions is the *harness*. People who build agents often describe the split with a car. The model is the engine, and the harness is everything that turns the engine's power into a trip somewhere, from the steering to the brakes. A better engine helps, but nobody drives an engine on its own.
 
 The harness is as central to the agent as the model.
 
@@ -146,7 +146,7 @@ Once the workflow is useful, you can run another instance alongside it. Then fou
 
 Separate working copies also help when several agents are developing different changes to the same project. In Git, a *branch* records a separate line of development, and a *worktree* gives it its own folder of working files.[^worktrees] One agent can revise the reporting script while another works on its template, without both silently editing the same copy, though their changes still need to be brought together and checked. You don't have to learn Git's commands now, but this ability to preserve history and separate ongoing changes is worth borrowing beyond software.
 
-The work can multiply faster than your capacity to assess it. The programmer and writer Simon Willison describes finding bounded tasks to run alongside one significant change he is reviewing closely.[^parallel] That is a useful starting arrangement: let routine work progress while you concentrate on something consequential, then improve the coordination as you learn. There's no prize for generating ten reports you can't use.
+The work can multiply faster than your capacity to assess it. The programmer and writer Simon Willison describes finding bounded tasks to run alongside one significant change he is reviewing closely.[^parallel] That is a useful starting arrangement: let routine work progress while you concentrate on something consequential, then improve the coordination as you learn. How closely to watch each piece of work is an old management question. Grove's answer was *task-relevant maturity*: supervise according to someone's "experience with a specific task and his prior performance with it," not their ability in general.[^trm] An agent new to a kind of task gets close attention; a task it has done well many times can run with less. There's no prize for generating ten reports you can't use.
 
 Extra steps and workers can also cost money and add *latency*, the time spent waiting. If you want a clearer version of one sentence, ask for one. A recurring report has a stronger claim on reusable procedures, specialized workers and automatic checks than a disposable piece of wording.
 
@@ -189,3 +189,5 @@ Put the pieces of the thought exercise together. Sources feed a durable draft; a
 [^worktrees]: [Git, `git-worktree`](https://git-scm.com/docs/git-worktree), description and working-copy isolation.
 
 [^grounding]: OpenAI, ["Why language models hallucinate"](https://openai.com/index/why-language-models-hallucinate/), 5 September 2025. The article describes continuing efforts and remaining errors, not a guarantee that retrieved sources eliminate them.
+
+[^trm]: Andrew S. Grove, *High Output Management* (Random House, 1983), 61 and chapter 12. Grove credits the idea to Paul Hersey and Kenneth Blanchard, who proposed matching a leader's style to the follower's maturity in "Life Cycle Theory of Leadership," *Training and Development Journal*, May 1969.

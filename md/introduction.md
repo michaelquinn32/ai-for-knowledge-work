@@ -2,7 +2,7 @@
 
 Think of a piece of work you would like to do properly: a report bringing together several sources, an analysis worth testing or an explanation your colleagues keep asking for. Your time and attention are limited. You can only concentrate on one thing, so you have to choose what gets done. Useful work remains undone.
 
-AI agents change that calculation because they can work in parallel in ways you cannot. Several agents can work on different parts of one task while others move separate projects forward. Given the relevant files and tools, they can prepare work you can inspect, question and send back for revision. Your ability to direct that work becomes more important: choosing worthwhile assignments, supplying their context and judging the results. Those are management responsibilities, even when nobody has a management title.
+AI agents change that calculation because they can work in parallel in ways you cannot. Several agents can work on different parts of one task while others move separate projects forward. Given the relevant files and tools, they can prepare work you can inspect, question and send back for revision. Your ability to direct that work becomes more important: choosing worthwhile assignments, supplying their context and judging the results. Those are management responsibilities, even when nobody has a management title. Andy Grove, who ran Intel, called one line the most important sentence in his book on management: "The output of a manager is the output of the organizational units under his supervision or influence."[^grove] Direct agents well, and your output grows the same way.
 
 These technologies have transformed software engineering, offering a preview of the future of knowledge work. At Delphos Labs, I am the Head of Engineering, which makes me a manager, a data scientist and a software engineer at once. Multiple roles are the norm at a startup like mine, and in heavily agentic work like mine. Each day I manage several parallel streams of work, with agents doing much of the coding while I scope assignments and review results.
 
@@ -80,5 +80,4 @@ My aim is for you to leave with a way to put agents to work on something you car
 
 [^rubin]: Rick Rubin, [*The Way of Code*](https://www.thewayofcode.com/), official project description: "The Timeless Art of Vibe Coding," with artifacts that can be creatively modified using AI.
 
-
-
+[^grove]: Andrew S. Grove, *High Output Management* (Random House, 1983), xii.

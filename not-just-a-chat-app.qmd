@@ -144,7 +144,7 @@ Here's the condition from Step 3. With the permission mode on Auto, start with a
 Run one task whose answer you can check, then check it. That's how you know the setup works.
 :::
 
-Chapter 2 borrowed an engineering rule: if you liked it, you should have put a test on it. Your setup deserves one too. Use a small piece of your own work with an answer you can verify, or download my sample invoice review from the book's [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work) and put it in your work folder.
+Chapter 2 borrowed an engineering rule: if you liked it, you should have put a test on it. Your setup deserves one too, and so does every task you hand to an agent, because handing over the task doesn't hand over responsibility for the result. If the agent gets a figure wrong, it's still your figure. Andy Grove made the same point to managers: "delegation without follow-through is abdication."[^abdication] The first follow-through is on the setup itself. Before you trust it with real work, try it on a task whose answer you can check for yourself. Use a small piece of your own work, or download my sample invoice review from the book's [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work) and put it in your work folder.
 
 Open your **AI Work** project, start a new session and describe the task. Name the files to compare, where the result should go and what the agent must leave alone (Figure 3.8). I asked for a Markdown file, the plain-text format from Chapter 1, which ends in `.md`. Claude previews it, and any text editor opens it.
 
@@ -260,4 +260,4 @@ Chapter 4 starts with the loop you just ran: gather context, plan the work, have
 
 [^karpathy-wiki]: Andrej Karpathy, ["LLM Wiki: A pattern for building personal knowledge bases using LLMs"](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f), GitHub Gist, 4 April 2026. A practitioner pattern, not an evaluation.
 
-
+[^abdication]: Andrew S. Grove, *High Output Management* (Random House, 1983), 60.
