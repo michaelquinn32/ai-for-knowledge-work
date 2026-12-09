@@ -1,4 +1,4 @@
-# Not just a chat app
+ownl# Not just a chat app
 
 I hope everyone reading this book has previously chatted with ChatGPT, Claude or Gemini. The great thing about these products is how simple they are: go to a website, type a question and you're ready to go.
 
@@ -48,7 +48,7 @@ Agentic work is far more intense than regular chat, so a paid plan is essential 
 
 A question about one charge takes a single exchange with the model. Checking three invoices against a fee schedule takes dozens. The agent lists the folder, opens each file, compares each line, runs a little code to do the arithmetic, writes the table and reads it back.[^runs-code] Each step sends text to the model and gets text back, measured in tokens, the units we met in Chapter 1, and you pay for both directions. Anthropic put a number on the difference: "agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats."[^token-use]
 
-So what should you do? Pick a provider, and if your firm has approved one, use that. For client work, check two terms with whoever approves your tools: whether your conversations can be used to train future models, and how long the provider keeps a copy, which can be longer than you keep yours. Business plans generally have stricter terms than individual ones, which is often why a firm pays for them.[^data-use] Choose the lowest paid tier that includes the desktop agent features. For Claude, that's Pro at $20 a month; Max at $100 and Ultra at $200 raise the limits. ChatGPT Plus is also $20 a month, with Pro tiers at $100, $200 and $500, and its free plan includes a limited taste of Work, the app's agent mode.[^claude-pricing][^openai-pricing] Both companies cap your use over a window of hours and over a week, and the amounts change regularly. Both apps show where you stand under **Settings > Usage**, so you can watch the meter and budget as you go. When you keep hitting the limit, move up a tier, or buy extra usage and set a spending cap.[^allowances]
+So what should you do? Pick a provider, and if your employer has approved one, use that. For client work, check two terms with whoever approves your tools: whether your conversations can be used to train future models, and how long the provider keeps a copy, which can be longer than you keep yours. Business plans generally have stricter terms than individual ones, which is often why an employer pays for them.[^data-use] Choose the lowest paid tier that includes the desktop agent features. For Claude, that's Pro at $20 a month; Max at $100 and Ultra at $200 raise the limits. ChatGPT Plus is also $20 a month, with Pro tiers at $100, $200 and $500, and its free plan includes a limited taste of Work, the app's agent mode.[^claude-pricing][^openai-pricing] Both companies cap your use over a window of hours and over a week, and the amounts change regularly. Both apps show where you stand under **Settings > Usage**, so you can watch the meter and budget as you go. When you keep hitting the limit, move up a tier, or buy extra usage and set a spending cap.[^allowances]
 
 Paying per use is the alternative: the same models are also sold by the token, which is how developers pay for them. A flat monthly fee can buy far more agent work than the same money spent at those prices, and it's safer than an open-ended bill: when you hit the limit, the work stops and you decide what happens next.
 
@@ -62,7 +62,7 @@ Many people and firms already use more than one vendor. The venture capital firm
 The website is a conversation. The desktop app can open your folder, run a task for minutes at a time and save files you can inspect.
 :::
 
-Download the Claude desktop app or the ChatGPT desktop app, sign in with your paid account and look for where a task starts. In Claude, on a paid plan, it's a single input box (Figure 3.1). In ChatGPT, switch the app to its Work mode.[^claude-desktop][^work-desktop]
+Download the Claude, ChatGPT or Gemini desktop app, sign in with your paid account and look for where a task starts. In Claude, on a paid plan, it's a single input box (Figure 3.1). In ChatGPT, switch the app to its Work mode.[^claude-desktop][^work-desktop]
 
 ![The Claude desktop app. It looks like a chat, but the sidebar lists projects, scheduled tasks, design tools and connected services, which you'll meet later in this chapter.](images/ch03-app-overview.png)
 
