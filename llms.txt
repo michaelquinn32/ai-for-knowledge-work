@@ -11,6 +11,7 @@ Each chapter is available as plain Markdown, ready to load into your own tools.
 - [Key concepts: the modern agent in plain terms](https://ai-for-knowledge-work.com/md/key-concepts.md)
 - [What happened to software engineering](https://ai-for-knowledge-work.com/md/software-engineering.md)
 - [Not just a chat app](https://ai-for-knowledge-work.com/md/not-just-a-chat-app.md)
+- [The core loop](https://ai-for-knowledge-work.com/md/core-loop.md)
 
 ## Optional
 
