@@ -58,9 +58,9 @@ What carries over from software is a set of habits, not a toolkit, and the stand
 
 The book runs in four parts, and each one leans on the last. Part I covers the core concepts: what an agent is, why software engineering changed first and how to set up the tools you'll use. It ends with your first piece of delegated work.
 
-Part II is the working method. It names the loop under almost all knowledge work and runs it on a realistic client deliverable and on this book itself. Then it takes the two ends of the loop that stay yours: giving the agent what it needs to know, written down once so it can be reused, and reviewing what comes back.
+Part II is the working method. It names the loop under almost all knowledge work and runs it on a realistic client deliverable and on this book itself. Then it takes the two ends of the loop that matter most: giving the agent what it needs to know, written down once so it can be reused, and checking what comes back, including with agents that review one another's work.
 
-Part III takes the loop further, from agents that review one another's work to many agents running at once and whole organizations working this way. Part IV applies it all to professional case studies, and I will distinguish proposed approaches from completed engagements. It closes with a different type of agent.
+Part III takes the loop further, from many agents running at once to reshaping your own tools and whole organizations working this way. Part IV applies it all to professional case studies, and I will distinguish proposed approaches from completed engagements. It closes with a different type of agent.
 
 You can try the work as you read. Wherever a chapter runs an example, the sample files are in the book's [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work), ready to download and run with your own agent.
 

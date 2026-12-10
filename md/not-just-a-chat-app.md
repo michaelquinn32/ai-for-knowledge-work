@@ -52,7 +52,7 @@ So what should you do? Pick a provider, and if your firm has approved one, use t
 
 Paying per use is the alternative: the same models are also sold by the token, which is how developers pay for them. A flat monthly fee can buy far more agent work than the same money spent at those prices, and it's safer than an open-ended bill: when you hit the limit, the work stops and you decide what happens next.
 
-Expect your agent work to grow more intense over time. As you trust the setup, you hand it bigger jobs, and Chapter 9 runs several agents at once. The extremes show where that road leads. Suppose an agent takes one step a minute, and each step sends 100,000 tokens of input and gets back 1,500 tokens of output. At Claude Opus 5.5's published prices, one step comes to about 8.8 cents.[^usage-prices] At 60 steps an hour, that's $5.28 an hour. One agent working a normal month of eight-hour days costs about $929. Ten agents running around the clock for a month cost about $38,000. Subscriptions hide usage like this: Anthropic once said a single user had consumed tens of thousands of dollars' worth of model usage on a $200 plan.[^heavy-use]
+Expect your agent work to grow more intense over time. As you trust the setup, you hand it bigger jobs, and Chapter 8 runs several agents at once. The extremes show where that road leads. Suppose an agent takes one step a minute, and each step sends 100,000 tokens of input and gets back 1,500 tokens of output. At Claude Opus 5.5's published prices, one step comes to about 8.8 cents.[^usage-prices] At 60 steps an hour, that's $5.28 an hour. One agent working a normal month of eight-hour days costs about $929. Ten agents running around the clock for a month cost about $38,000. Subscriptions hide usage like this: Anthropic once said a single user had consumed tens of thousands of dollars' worth of model usage on a $200 plan.[^heavy-use]
 
 Many people and firms already use more than one vendor. The venture capital firm Menlo Ventures found the average American AI user now uses three general AI assistants, up from 2.2 a year earlier. Among businesses on Ramp's spending platform in October 2026, 44.8% paid Anthropic and 40.6% paid OpenAI, while only 56.8% paid for any AI at all, so a large share must be paying both.[^multi-vendor] None of this means you should start big. It means you should budget for AI the way you would for a professional tool or outside help, and compare the cost with the value of your time and the work you can now take on, not with zero.
 
@@ -158,7 +158,7 @@ When my run of the sample finished, the agent reported three discrepancies (Figu
 
 ![The finished task. The summary in the conversation is a claim; the table it saved in **Drafts** and the invoices in **Sources** are the evidence to check it against.](images/ch03-task-done.png)
 
-Now do the checking. Open the fee schedule and confirm the $900 rate. Add up invoice 1003's lines yourself. Make sure nothing in **Sources** changed. Each check takes a minute, and the point isn't distrust: the agent's summary is a claim, and the files are the evidence. Chapters 7 and 8 build checks like these into the work.
+Now do the checking. Open the fee schedule and confirm the $900 rate. Add up invoice 1003's lines yourself. Make sure nothing in **Sources** changed. Each check takes a minute, and the point isn't distrust: the agent's summary is a claim, and the files are the evidence. Chapter 7 builds checks like these into the work.
 
 ::: {.callout-note title="Sam's practice: the same check, set up"}
 Set up, Sam's invoice check is the run above: one request, nothing to paste and a table waiting in **Drafts**. The checking is still Sam's.
@@ -174,7 +174,7 @@ The invoice table was small, but the same arrangement scales: the agent can work
 
 Decks are the next thing worth trying. Claude can build one from your material and export it to PowerPoint or PDF.[^design] They're also good practice for reviewing, because a polished layout makes weak content easy to miss. Chapter 4 uses a deck as its example of a piece of work, start to finish.
 
-Claude and ChatGPT can also run tasks on a schedule; in Claude, that's the **Scheduled** row on your project page. A scheduled task that uses your folder runs only while your computer is awake and the app is open.[^scheduled] Run a task by hand and review the result before you put it on a schedule. Chapter 9 covers work that starts without you.
+Claude and ChatGPT can also run tasks on a schedule; in Claude, that's the **Scheduled** row on your project page. A scheduled task that uses your folder runs only while your computer is awake and the app is open.[^scheduled] Run a task by hand and review the result before you put it on a schedule. Chapter 8 covers work that starts without you.
 
 ## Build your context over time
 

@@ -21,6 +21,17 @@ chapter.
 
 All sample data is fictional. No real supplier, client or agreement is described.
 
+## Skills
+
+| Folder | Chapter | What it does |
+|---|---|---|
+| [`skills/find-your-voice/`](skills/find-your-voice/) | Chapter 5 | Builds a one-page voice guide from samples of your own writing, by comparing them with the model's default prose. Run it again when you change models. |
+
+A skill is a folder with a `SKILL.md` file. To use one in the Claude app, download the
+repository, compress the skill's folder into a ZIP file, then choose **Customize >
+Skills > + > Create skill > Upload a skill**. In Claude Code, copy the folder into your
+skills folder instead.
+
 ## License
 
 The book's text, figures and screenshots: [CC BY-NC-ND 4.0](LICENSE-text.md). The sample
