@@ -209,13 +209,29 @@ $callout-kinds: (
 .callout-emoji { font-size: 1.1em; margin-right: 0.15em; }
 .nav-footer { max-width: 1100px; margin: 0 auto; font-size: 0.85rem; }
 
-// ---- Phone: keep the breadcrumb on one line ----
+// ---- Phone: keep the breadcrumb on one line, and the search button on screen ----
+// The breadcrumb is a flex item; without min-width: 0 it refuses to shrink, so a long
+// chapter title pushes the search button off the right edge.
+.quarto-secondary-nav .container-fluid { min-width: 0; }
+.quarto-secondary-nav .quarto-page-breadcrumbs {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
 .quarto-secondary-nav .breadcrumb {
   flex-wrap: nowrap;
   overflow: hidden;
   white-space: nowrap;
+  min-width: 0;
+}
+.quarto-secondary-nav .breadcrumb-item { min-width: 0; }
+.quarto-secondary-nav .breadcrumb-item:not(:last-child) { flex-shrink: 0; }
+.quarto-secondary-nav .breadcrumb-item:last-child {
+  overflow: hidden;
   text-overflow: ellipsis;
 }
+.quarto-secondary-nav .quarto-btn-toggle,
+.quarto-secondary-nav .quarto-search-button { flex-shrink: 0; }
 
 // Right-hand list: hanging indent so wrapped section titles clear their numbers.
 #TOC > ul > li > a.nav-link { padding-left: calc(0.65rem + 1.9em); text-indent: -1.9em; }
