@@ -41,6 +41,7 @@ book:
     - part: "Part II: Agentic workflows"
       chapters:
         - core-loop.qmd
+        - writing-with-ai.qmd
   page-footer:
     border: true
     left: "© 2026 Michael Quinn. Text licensed [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/); sample files MIT."
