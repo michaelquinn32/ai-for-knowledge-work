@@ -232,6 +232,12 @@ $callout-kinds: (
 }
 .quarto-secondary-nav .quarto-btn-toggle,
 .quarto-secondary-nav .quarto-search-button { flex-shrink: 0; }
+// On a phone there is room for one crumb: show the chapter, not the part.
+@media (max-width: 767.98px) {
+  .quarto-secondary-nav .breadcrumb-item:not(:last-child) { display: none; }
+  .quarto-secondary-nav .breadcrumb-item:last-child { padding-left: 0; }
+  .quarto-secondary-nav .breadcrumb-item:last-child::before { display: none; }
+}
 
 // Right-hand list: hanging indent so wrapped section titles clear their numbers.
 #TOC > ul > li > a.nav-link { padding-left: calc(0.65rem + 1.9em); text-indent: -1.9em; }
