@@ -15,13 +15,13 @@ That judgment has a place in the loop you ran on the invoices, and you'll run th
 Each stage of the loop has a job, and a different share of each job falls to you.
 
 1. **Context.** Everything the work depends on: your sources, what the person asking actually wants and what you know that they don't. The agent reads; you fill the gaps.
-2. **Plan.** What will be made, how you'll know it's done and what it must not do. You review the plan and agree it before the agent builds.
+2. **Plan.** What will be made, how you'll know it's done and what it must not do. You review the plan and agree on it before the agent builds.
 3. **Execute.** The agent produces the memo, the table or the deck. This used to take most of the time, and it's now the cheapest part of the loop.
 4. **Feedback.** You review what came back, as its audience would, and send it round again.
 
 ![The core loop. The agent handles the middle; you own the ends. The plan has a small loop of its own: you review it, it's revised, and the check on **Plan** is your sign-off. The dashed arc is the rounds of edits between review and the next build.](figures/ch04-loop.svg)
 
-Figure 4.1 is the loop for a single task. Feedback rarely sends you all the way back to the beginning; usually it sends the work back for edits, and a good piece of work goes round that small loop several times before it's done.
+Figure 4.1 is the loop for a single task. Feedback rarely sends you all the way back to the beginning; usually it sends the work back for edits, and a good piece of work goes around that small loop several times before it's done.
 
 ::: {.callout-note title="Note: the loop grows from here"}
 This is the loop at its simplest, on purpose. Later chapters add to every stage, from connecting the agent to your context (Chapter 6) to second agents that check the first (Chapter 7), but the four stages stay the same.
@@ -35,7 +35,7 @@ Since coding agents took off in early 2025, the people who build and use them ha
 - **Superpowers**, a popular set of skills for coding agents, brainstorms, writes a plan and then executes it, stopping for your approval along the way.[^superpowers-flow]
 - **Garry Tan**, who runs the startup accelerator Y Combinator, publishes his own setup, gstack, which works "like a small engineering team," starting with a partner who "pushes back on your idea before you write a line."[^gstack]
 
-Nearly all of them come from software development, where the loop was written down long before agents arrived. The names differ, but the order doesn't: understand the problem, agree in writing what will be built, build it and check it. This book's four stages condense that shared practice for work that isn't code. If one of these workflows suits you, try it; everything in this chapter applies to it.
+Nearly all of them come from software development, where the loop was written down long before agents arrived. The names differ, but the order doesn't: understand the problem, agree in writing on what will be built, build it and check it. This book's four stages condense that shared practice for work that isn't code. If one of these workflows suits you, try it; everything in this chapter applies to it.
 
 The order matters because each stage hands its output to the next. The context feeds the plan, the plan directs the build and the build is what you review. A mistake travels. A wrong fact in the context becomes a wrong line in the plan, then a confident slide or a polished paragraph, and at each step it's harder to see and costlier to undo. The ends belong to you because problems start there, and that's also where they're cheapest to catch.
 
@@ -63,7 +63,7 @@ Sam's sources are one short email, a page about the clinics and a few files abou
 
 ## Stage 2: Plan
 
-::: {.callout-note title="The lesson: agree a rough plan before anything is built"}
+::: {.callout-note title="The lesson: agree on a rough plan before anything is built"}
 Ask for a rough description of the work first. Send its open questions back for research, keep only the decisions that are yours and review it as you'd review any document before you approve it.
 :::
 
@@ -167,7 +167,7 @@ The inner loop ends when the work is good enough to send. Stop there, and the ne
 - **Read before you save.** The agent proposes; you decide, and you keep each rule where it belongs.
 - **Audit your past sessions.** When a stretch of work seems worth learning from, have the agent read back through it for lessons you missed.
 
-![Loops in loops. Inside each task, the work goes round in rounds of edits. Each finished task leaves lessons in your rules, and the next task starts from them. An audit reads back across past sessions for lessons you missed.](figures/ch04-loops-in-loops.svg)
+![Loops in loops. Inside each task, the work goes around in rounds of edits. Each finished task leaves lessons in your rules, and the next task starts from them. An audit reads back across past sessions for lessons you missed.](figures/ch04-loops-in-loops.svg)
 
 Keep what you approve in one of two places. **Standing instructions** apply to every session in a project, so they suit rules that always hold: keep claims within the source, label inferences, deliver reviewable work as an artifact. In the Claude app, they live in a project's Instructions box. Many agents read them instead from a plain file in the folder with your work, commonly called `AGENTS.md`, which OpenAI's Codex, Cursor, GitHub Copilot and now Claude Code all read.[^agentsmd] A **skill** is a written-down procedure the agent follows when you ask for it, so it suits one job done the same way each time: how you build a proposal, run a monthly close or prepare a contract summary. Both are plain text. You can read them, edit them and hand them to a colleague, and they contain no code unless you want some. When you write a skill, generalize the lesson. A procedure that still carries one client's names and numbers will repeat them for the next client.
 
@@ -185,13 +185,13 @@ Sam started with a research note, not slides:
 
 > Read everything in `Sources`. Write `Drafts/research-note.md`: what the client needs, what they asked for, who will be in the room and what those people care about. Say which file each point came from. Don't start on slides.
 
-The note came back at about a thousand words, with every point tagged by the file it came from, and the tags held when I checked them. The agent marked its own readings as "(inference)," such as new patients up "roughly 20%." It ended with five questions only Sam could answer, from when the seventh clinic would open to whether the practice-management vendor had already offered a fix. The seventh clinic opens next autumn, the vendor had offered a paid upgrade to its forms that wouldn't stop the double entry and nobody has measured how long the front desk spends on each new patient. The agent added Sam's answers, tagged as Sam's, and drew a consequence nobody had asked for. With no measured baseline, the proposal "can't promise a number for Harbor Street; it can only cite the physiotherapy result" from Sam's past work.
+The note came back at about a thousand words, with every point tagged by the file it came from, and the tags held when I checked them. The agent marked its own readings as "(inference)," such as new patients up "roughly 20%." It ended with five questions only Sam could answer, from when the seventh clinic would open to whether the practice-management vendor had already offered a fix. The seventh clinic opens next autumn, the vendor had offered a paid upgrade to its forms that wouldn't stop the retyping and nobody has measured how long the front desk spends on each new patient. The agent added Sam's answers, tagged as Sam's, and drew a consequence nobody had asked for. With no measured baseline, the proposal "can't promise a number for Harbor Street; it can only cite the physiotherapy result" from Sam's past work.
 
 Then Sam asked about the gaps on Sam's side:
 
 > Before we plan, explain two things in plain words: why the partners might compare me with their practice-management vendor, and how a short proposal for busy partners is usually structured. Under 200 words.
 
-To a dentist, the answer explained, intake forms sound like a software problem, so the vendor looks like the natural fix; Sam's case is that the double entry comes from how paper moves between the website, the clipboard and the desk. The structure it proposed ended with the decision Sam is asking for, a slide none of the partners' questions called for.
+To a dentist, the answer explained, intake forms sound like a software problem, so the vendor looks like the natural fix; Sam's case is that the retyping comes from how paper moves between the website, the clipboard and the desk. The structure it proposed ended with the decision Sam is asking for, a slide none of the partners' questions called for.
 
 ### 2. Plan
 
