@@ -17,3 +17,4 @@ Each chapter is available as plain Markdown, ready to load into your own tools.
 ## Optional
 
 - [Sample files for the exercises](https://github.com/michaelquinn32/ai-for-knowledge-work/tree/main/examples)
+- [Skills from the book](https://github.com/michaelquinn32/ai-for-knowledge-work/tree/main/skills)
