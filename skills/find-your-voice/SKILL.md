@@ -1,6 +1,6 @@
 ---
 name: find-your-voice
-description: Build or refresh a written voice guide from samples of your own writing, so an AI model drafts closer to how you write. Use when starting to write with a new model, when drafts keep sounding generic, or when you say "find my voice", "write a voice guide" or "update my voice guide".
+description: Build or refresh a written voice guide from samples of your own writing, so an AI model drafts closer to how you write. Use when starting to write with a new model, when drafts keep sounding generic or when you say "find my voice", "write a voice guide" or "update my voice guide".
 ---
 
 # Find your voice
@@ -40,7 +40,7 @@ Keep the answers. They tell you which differences matter.
 2. Compare that paragraph with the samples, point by point: how sentences start and end,
    their length and variety, how paragraphs open, how claims are qualified, how examples
    and numbers are used, the words the user reaches for, punctuation habits, how the
-   reader is addressed, and what the user never does.
+   reader is addressed and what the user never does.
 3. For each difference, quote the sample that shows it. A point you can't quote isn't a
    finding; drop it.
 
@@ -67,7 +67,7 @@ Show the guide to the user. Ask which points they disagree with, and remove thos
 ## Step 5: Test it
 
 Ask the user for a short brief, something they'd really write. Draft one paragraph twice:
-once with no guide and once with it. Show both, labelled. Ask which is closer, and what
+once with no guide and once with it. Show both, labeled. Ask which is closer, and what
 still sounds wrong. Turn each answer into a change to the guide, quoting the paragraph.
 
 Suggest that the user write the opening sentence of real drafts themselves. A model that
