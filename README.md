@@ -14,6 +14,7 @@ request.
 |---|---|---|
 | [`examples/ch03-invoice-review/`](examples/ch03-invoice-review/) | Chapter 3, Step 5 | A sample matter folder for your first real task: three invoices and the fee schedule they should match. |
 | [`examples/ch04-client-deck/`](examples/ch04-client-deck/) | Chapter 4 | A sample proposal folder: a fictional client's request and public material, plus a consultant's biography, past work, standard offer and brand. Replace the `About me` files with your own. |
+| [`examples/ch05-proposal-letter/`](examples/ch05-proposal-letter/) | Chapter 5 | The follow-up letter request for the Chapter 4 proposal, plus three sample letters and notes for building a voice guide. Copy its `Sources/` into your Chapter 4 folder after finishing the deck. |
 
 To use an example, download the repository (**Code > Download ZIP** on GitHub),
 copy the example's `SAMPLE - …` folder into your work folder and follow the

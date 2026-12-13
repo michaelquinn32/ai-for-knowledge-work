@@ -11,10 +11,11 @@ The book is free to read here, and always will be.
 
 ## Status
 
-The book is a work in progress, published in batches. The first batch is the
-[Introduction](introduction.qmd) and Part I, which covers the core concepts and ends with
-your first piece of delegated work. Part II, the working method, comes next. Once the book
-is complete, it will also be available on Leanpub.
+The book is a work in progress, published as chapters finish. The
+[Introduction](introduction.qmd), Part I (Core concepts) and the first two chapters of
+Part II (Agentic workflows) are online now, taking you from setup through the core work
+loop and writing with agents. Once the book is complete, it will also be available on
+Leanpub.
 
 ## How it was written
 
@@ -28,15 +29,16 @@ argument.
 
 Every chapter is also available as plain Markdown, listed in
 [`llms.txt`](llms.txt), so you can load the book into your own agent and ask it
-questions. The sample files for the exercises are in the book's
-[GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work/tree/main/examples).
+questions. The [sample files](https://github.com/michaelquinn32/ai-for-knowledge-work/tree/main/examples)
+for the exercises and the [skills](https://github.com/michaelquinn32/ai-for-knowledge-work/tree/main/skills)
+from the book are in its GitHub repository.
 
 ## About the author
 
 Michael Quinn is the Head of Engineering at [Delphos Labs](https://www.delphoslabs.com).
 Before Delphos Labs, he spent nearly nine years at Google working on AI, internal systems
 and data quality. He writes about AI and knowledge work at
-[msquinn.com](https://msquinn.com).
+[msquinn.com](https://www.msquinn.com).
 
 This is a personal project. It isn't published or endorsed by Delphos Labs.
 
