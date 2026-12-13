@@ -1,10 +1,10 @@
-ownl# Not just a chat app
+# Not just a chat app
 
 I hope everyone reading this book has previously chatted with ChatGPT, Claude or Gemini. The great thing about these products is how simple they are: go to a website, type a question and you're ready to go.
 
-::: {.callout-note title="Sam's practice: a question or a piece of work"}
-Sam is checking a client's invoices with ChatGPT. The client's bookkeeping firm bills monthly, and three invoices sit in a folder next to the fee schedule both sides agreed. Asking ChatGPT what a "pay run" is takes one exchange; that's a question. Checking every invoice against the fee schedule and listing each charge that doesn't match is a piece of work. It spans four files, and in a chat window Sam carries each of them in and each answer back out.
-:::
+> **Sam's practice: a question or a piece of work**
+>
+> Sam is checking a client's invoices with ChatGPT. The client's bookkeeping firm bills monthly, and three invoices sit in a folder next to the fee schedule both sides agreed. Asking ChatGPT what a "pay run" is takes one exchange; that's a question. Checking every invoice against the fee schedule and listing each charge that doesn't match is a piece of work. It spans four files, and in a chat window Sam carries each of them in and each answer back out.
 
 Work like Sam's invoice check is what this book is about, and you can start on it today. It takes some setup first. Claude and ChatGPT both have desktop apps that open a folder, work through a task for minutes at a time and save finished files where you can check them. In Chapter 2, we saw why software engineering got there first. This chapter covers those tools and the one-time setup that connects them to your own work. It's harder than opening a website, but you mostly do it once, and it pays you back every time after.
 
@@ -16,13 +16,13 @@ When somebody says "AI did it," most people picture a reply in a chat box, copie
 
 That's also where a lot of AI slop comes from. Some of it is laziness or greed, or people unwilling to stand behind their own work. But it's just as much a review and workflow problem. If you can't meaningfully edit what comes back, and you can't shape it beyond typing another prompt by hand, you won't do the work of making it good. There has to be a better way, and thankfully there is. My own story shows the problem first.
 
-::: {.callout-note title="Case study: what working in a chat app cost me"}
-In the Introduction, I described drafting a design document of more than a hundred pages in about three days. Here's what the process was like.[^knowledge-stack]
-
-The document had to live in Google Docs in a preset format, alongside a slide deck for the review meeting and a spreadsheet tracking the implementation plan, which was the original source of truth for what we would build. At the time, ChatGPT could write none of those files directly, and my company didn't give it access to our Drive. So every section went through the same loop: draft it in ChatGPT, copy it into Google Docs, repair the formatting, then find the matching slide and row and make sure they still agreed. I called it the copy-paste tax. By the end, I reckoned I'd spent more time on formatting than on anything else.
-
-Getting the work back *into* the conversation was just as hard. As a chat grows, earlier material fades, so I pasted large sections of the document back in, losing their formatting each time and wrapping them in tags like `<section>` to help the model keep them apart. Some chats grew so large they stopped responding, and a fresh chat started from scratch. The chat didn't have *state*, a record that stays put between sessions, the way a file on your computer does.
-:::
+> **Case study: what working in a chat app cost me**
+>
+> In the Introduction, I described drafting a design document of more than a hundred pages in about three days. Here's what the process was like.[^knowledge-stack]
+>
+> The document had to live in Google Docs in a preset format, alongside a slide deck for the review meeting and a spreadsheet tracking the implementation plan, which was the original source of truth for what we would build. ChatGPT's connectors could pull my sources in from GitHub, Notion and our meeting notes, which is why the drafting moved so fast, but it could write none of those output files directly, and my company didn't give it access to our Drive. So every section went through the same loop: draft it in ChatGPT, copy it into Google Docs, repair the formatting, then find the matching slide and row and make sure they still agreed. I called it the copy-paste tax. By the end, I reckoned I'd spent more time on formatting than on anything else.
+>
+> Getting the work back *into* the conversation was just as hard. As a chat grows, earlier material fades, so I pasted large sections of the document back in, losing their formatting each time and wrapping them in tags like `<section>` to help the model keep them apart. Some chats grew so large they stopped responding, and a fresh chat started from scratch. The chat didn't have *state*, a record that stays put between sessions, the way a file on your computer does.
 
 There was one ironic upside. Because I had to touch every section to get it into its final form, I kept reading, and I caught errors I would otherwise have missed. But that's a silver lining on a poor workflow. Modern desktop apps put the parts worth checking within easy reach: you can watch each step as the agent takes it, preview the files it creates and open the files themselves.[^review-tools] You don't need a chore to make you pay attention; you need the habit of looking, and we'll start building it in the next chapter.
 
@@ -30,7 +30,7 @@ As for the copy-paste tax, the fix isn't a better prompt. It's giving the agent 
 
 ## What you'll set up
 
-Here are the five setup steps you'll need to complete, each followed by why it matters.
+The setup comes down to five steps, and seeing the whole sequence first makes the details easier to follow:
 
 1. **Get a paid subscription.** Agent work uses far more of your plan's allowance than chat, and free plans run out fast.
 2. **Install a desktop app.** The desktop app is what can open a folder and return files.
@@ -41,10 +41,6 @@ Here are the five setup steps you'll need to complete, each followed by why it m
 I'll show examples in the Claude desktop app on Windows, working through a sample version of the invoice review. It's all basically the same in ChatGPT, and I'll note the differences where they matter.
 
 ## Step 1: Get a subscription
-
-::: {.callout-note title="The lesson: a subscription is part of the setup"}
-Agentic work is far more intense than regular chat, so a paid plan is essential for real agent work, not an upgrade for later.
-:::
 
 A question about one charge takes a single exchange with the model. Checking three invoices against a fee schedule takes dozens. The agent lists the folder, opens each file, compares each line, runs a little code to do the arithmetic, writes the table and reads it back.[^runs-code] Each step sends text to the model and gets text back, measured in tokens, the units we met in Chapter 1, and you pay for both directions. Anthropic put a number on the difference: "agents typically use about 4× more tokens than chat interactions, and multi-agent systems use about 15× more tokens than chats."[^token-use]
 
@@ -58,21 +54,17 @@ Many people and firms already use more than one vendor. The venture capital firm
 
 ## Step 2: Install a desktop app
 
-::: {.callout-note title="The lesson: the desktop app is where the work happens"}
-The website is a conversation. The desktop app can open your folder, run a task for minutes at a time and save files you can inspect.
-:::
+Download the Claude desktop app or the ChatGPT desktop app, sign in with your paid account and look for where a task starts. In Claude, on a paid plan, it's a single input box (Figure 3.1). In ChatGPT, switch the app to its Work mode.[^claude-desktop][^work-desktop]
 
-Download the Claude, ChatGPT or Gemini desktop app, sign in with your paid account and look for where a task starts. In Claude, on a paid plan, it's a single input box (Figure 3.1). In ChatGPT, switch the app to its Work mode.[^claude-desktop][^work-desktop]
-
-![The Claude desktop app. It looks like a chat, but the sidebar lists projects, scheduled tasks, design tools and connected services, which you'll meet later in this chapter.](images/ch03-app-overview.png)
+![The Claude desktop app. It looks like a chat, but the sidebar lists projects, scheduled tasks, design tools and connected services, which you'll meet later in this chapter.](https://ai-for-knowledge-work.com/images/ch03-app-overview.png)
 
 It looks like the chat you already know, which is why it's easy to miss what has changed: this box starts work that reads and writes your files and keeps going until the job is done. For that, the agent needs a place to work.
 
 ## Step 3: Make a work folder and a project
 
-::: {.callout-note title="The lesson: limit side effects, not exploration"}
-Give the agent one backed-up work folder and let it read freely inside it. The folder limits what the agent can change; the backup lets you undo it.
-:::
+> **The lesson: limit side effects, not exploration**
+>
+> Give the agent one backed-up work folder and let it read freely inside it. The folder limits what the agent can change; the backup lets you undo it.
 
 Create one top-level folder for all your agent work. I call mine **AI Work**, and it lives in OneDrive, which keeps a version history of every file. Inside it, make a subfolder for each piece of work, what a lawyer would call a matter and a consultant an engagement, plus a **Shared** folder for templates and reference material. Inside each matter, keep three folders apart: **Sources** for the originals, **Drafts** for anything the agent writes and **Decisions** for what's been approved. My sample invoice review has the fee schedule and the three invoices in **Sources**, and nothing else yet.
 
@@ -82,21 +74,21 @@ Now give the folder to the agent through a project, a home for long-running work
 
 Choose **Projects** in the sidebar, then **New project**. Name it after the folder, and describe what it's for (Figure 3.2).
 
-![Creating the project. The name matches the folder, and the description says what the folder holds. Leave **Context** for the next step.](images/ch03-project-create.png)
+![Creating the project. The name matches the folder, and the description says what the folder holds. Leave **Context** for the next step.](https://ai-for-knowledge-work.com/images/ch03-project-create.png)
 
-The new project opens on its own page (Figure 3.3). Every conversation you start from its box belongs to the project. On the right are three things the project can keep: **Instructions**, **Context** and **Scheduled**. All three are empty for now. We'll come back to this page as the book goes on and fill each one.
+The new project opens on its own page (Figure 3.3). Every conversation you start from its box belongs to the project. On the right sit the project's **Instructions**, **Context** and **Scheduled** tasks. All three are empty for now. We'll come back to this page as the book goes on and fill each one.
 
-![A new, empty project. Conversations start from the box on the left; the project's standing **Instructions**, its **Context** and its **Scheduled** tasks live on the right.](images/ch03-project-page.png)
+![A new, empty project. Conversations start from the box on the left; the project's standing **Instructions**, its **Context** and its **Scheduled** tasks live on the right.](https://ai-for-knowledge-work.com/images/ch03-project-page.png)
 
 To link the folder, choose **Add** next to **Context**, then **Link local folder**. The other options upload copies of files, which is the chat habit we're leaving behind. Pick the top-level **AI Work** folder, not one matter inside it, so the agent can see all your work. When Claude asks whether it may change files there, read the warning: Claude "can edit, delete, and share these files with connected tools." That's why the folder you choose matters so much.
 
-Choose **Always allow**. Back on the project page, **Context** now reads "1 linked folder," and the box for a new session already shows **AI Work** without your adding it (Figure 3.4). Open the project, start a conversation, and the agent has your folder.
+Choose **Always allow** for the folder itself; nothing outside can receive those files until you connect a service in Step 4, where sending stays gated. Back on the project page, **Context** now reads "1 linked folder," and the box for a new session already shows **AI Work** without your adding it (Figure 3.4). Open the project, start a conversation and the agent has your folder.
 
-![The project with its folder linked. Every new session starts with **AI Work** attached.](images/ch03-project-linked.png)
+![The project with its folder linked. Every new session starts with **AI Work** attached.](https://ai-for-knowledge-work.com/images/ch03-project-linked.png)
 
 Last, check the permission mode, to the right of the model name (Figure 3.5). I leave it on **Auto**.
 
-![The permission mode. **Manual** asks before the agent uses a new tool or opens a new website; **Auto** keeps working and stops to ask only if something looks unsafe.](images/ch03-permission-mode.png)
+![The permission mode. **Manual** asks before the agent uses a new tool or opens a new website; **Auto** keeps working and stops to ask only if something looks unsafe.](https://ai-for-knowledge-work.com/images/ch03-permission-mode.png)
 
 ### Why it's set up this way
 
@@ -114,11 +106,11 @@ The boundary limits what the agent can change, not what it can read. Freedom to 
 
 On individual plans, the agent runs in a temporary environment on Anthropic's servers and fetches a copy of each file it needs through the desktop app.[^claude-sandbox] In ChatGPT, you choose whether each task runs on your computer or in OpenAI's cloud, but even a local task sends prompts and file excerpts to OpenAI.[^chatgpt-work] Either way, the plan terms from Step 1 matter. The internet is limited too: in my settings, the agent can download only from what the app calls "standard download sites" (Figure 3.6).[^other-sandboxes]
 
-![Network settings under **Settings > Capabilities**. Mine keeps downloads to standard download sites; the app itself warns that going online "has security risks."](images/ch03-settings-internet.png)
+![Network settings under **Settings > Capabilities**. Mine keeps downloads to standard download sites; the app itself warns that going online "has security risks."](https://ai-for-knowledge-work.com/images/ch03-settings-internet.png)
 
 #### Auto mode is the right default
 
-In **Manual** mode, the agent stops and asks you to allow or deny each new kind of action. In **Auto** mode, it "runs without asking you, unless an automated check flags the action as risky." That check is built into the app and reviews each action before it runs; when it blocks something, Claude looks for a safer way or asks you.[^auto-mode] Manual mode now mostly costs you time, and a stream of approval prompts teaches people to click yes without reading. The check "can miss risky actions," so the boundary and the backup still matter, and connecting services gets a condition of its own in Step 4. Avoid the third mode, **Skip all approvals**, which turns the check off. ChatGPT's equivalents are **Ask for approval**, **Approve for me** and **Full access**.[^chatgpt-work]
+In **Manual** mode, the agent stops and asks you to allow or deny each new kind of action. In **Auto** mode, it "runs without asking you, unless an automated check flags the action as risky." That check is built into the app and reviews each action before it runs; when it blocks something, Claude looks for a safer way or asks you.[^auto-mode] Manual mode now mostly costs you time, while a stream of approval prompts teaches people to click yes without reading. The check "can miss risky actions," so the boundary and the backup still matter; connecting services gets a condition of its own in Step 4. Avoid the third mode, **Skip all approvals**, which turns the check off. ChatGPT's equivalents are **Ask for approval**, **Approve for me** and **Full access**.[^chatgpt-work]
 
 #### The backup is your undo
 
@@ -126,13 +118,9 @@ No agent app can undo everything it does, and stopping a task doesn't reverse wh
 
 ## Step 4: Connect one service
 
-::: {.callout-note title="The lesson: connect what the task needs"}
-A connected service lets the agent reach the applications where your work already lives. Start with one, and start with reading.
-:::
-
 Chapter 1 introduced connectors: the links that let an agent reach your email, calendar, documents and workplace chat. In Claude, they're under **Plugins** in the sidebar, alongside skills, which Chapter 4 covers (Figure 3.7). In ChatGPT, look under **Customize > Plugins**.[^connectors]
 
-![The **Plugins** page. Each connector names who built it: check that before you give it access to your mail.](images/ch03-plugins.png)
+![The **Plugins** page. Each connector names who built it: check that before you give it access to your mail.](https://ai-for-knowledge-work.com/images/ch03-plugins.png)
 
 Choose one service, sign in and look closely at the actions you're granting; reading messages and sending them are different permissions. Then test it with one lookup tied to your work, such as finding the email where the bookkeeping firm confirmed its rates.
 
@@ -140,35 +128,27 @@ Here's the condition from Step 3. With the permission mode on Auto, start with a
 
 ## Step 5: Run one real task and check it
 
-::: {.callout-note title="The lesson: test the setup before you rely on it"}
-Run one task whose answer you can check, then check it. That's how you know the setup works.
-:::
-
 Chapter 2 borrowed an engineering rule: if you liked it, you should have put a test on it. Your setup deserves one too, and so does every task you hand to an agent, because handing over the task doesn't hand over responsibility for the result. If the agent gets a figure wrong, it's still your figure. Andy Grove made the same point to managers: "delegation without follow-through is abdication."[^abdication] The first follow-through is on the setup itself. Before you trust it with real work, try it on a task whose answer you can check for yourself. Use a small piece of your own work, or download my sample invoice review from the book's [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work) and put it in your work folder.
 
 Open your **AI Work** project, start a new session and describe the task. Name the files to compare, where the result should go and what the agent must leave alone (Figure 3.8). I asked for a Markdown file, the plain-text format from Chapter 1, which ends in `.md`. Claude previews it, and any text editor opens it.
 
-![A task, typed in a new session in the **AI Work** project. The folder is already attached. Naming `Drafts/discrepancies.md` puts the result in your backed-up folder where you can find it, and "Don't change anything in Sources" protects the originals.](images/ch03-task-prompt.png)
+![A task, typed in a new session in the **AI Work** project. The folder is already attached. Naming `Drafts/discrepancies.md` puts the result in your backed-up folder where you can find it, and "Don't change anything in Sources" protects the originals.](https://ai-for-knowledge-work.com/images/ch03-task-prompt.png)
 
 Then watch it work. Each step appears as it runs (Figure 3.9).
 
-![The agent at work. "Running a command on your computer" is the agent reaching into your folder through the desktop app.](images/ch03-task-running.png)
+![The agent at work. "Running a command on your computer" is the agent reaching into your folder through the desktop app.](https://ai-for-knowledge-work.com/images/ch03-task-running.png)
 
 When my run of the sample finished, the agent reported three discrepancies (Figure 3.10). Invoice 1002 bills the quarterly tax filing at $950, against $900 in the fee schedule. Invoice 1003 bills a year-end planning session, a service the fee schedule doesn't list. And invoice 1003's total says $2,250, while its lines add up to $2,350. It also flagged something worth asking about: invoice 1003 bills three pay runs, where the other two bill two.
 
-![The finished task. The summary in the conversation is a claim; the table it saved in **Drafts** and the invoices in **Sources** are the evidence to check it against.](images/ch03-task-done.png)
+![The finished task. The summary in the conversation is a claim; the table it saved in **Drafts** and the invoices in **Sources** are the evidence to check it against.](https://ai-for-knowledge-work.com/images/ch03-task-done.png)
 
 Now do the checking. Open the fee schedule and confirm the $900 rate. Add up invoice 1003's lines yourself. Make sure nothing in **Sources** changed. Each check takes a minute, and the point isn't distrust: the agent's summary is a claim, and the files are the evidence. Chapter 7 builds checks like these into the work.
 
-::: {.callout-note title="Sam's practice: the same check, set up"}
-Set up, Sam's invoice check is the run above: one request, nothing to paste and a table waiting in **Drafts**. The checking is still Sam's.
-:::
+> **Sam's practice: the same check, set up**
+>
+> Set up, Sam's invoice check is the run above: one request, nothing to paste and a table waiting in **Drafts**. The checking is still Sam's.
 
 ## What you just unlocked
-
-::: {.callout-note title="The lesson: the same box does much more than chat"}
-Once the agent can work in your folder, it can produce finished deliverables and run on a schedule. Reviewing the result is still your job.
-:::
 
 The invoice table was small, but the same arrangement scales: the agent can work through a long task and return a document, a spreadsheet or a deck instead of a reply you have to paste. When I wrote that design document, carrying text out of a chat and reformatting it was simply how the work got done. Here the agent writes the file itself.
 
@@ -178,9 +158,9 @@ Claude and ChatGPT can also run tasks on a schedule; in Claude, that's the **Sch
 
 ## Build your context over time
 
-::: {.callout-note title="The lesson: leave the next task a usable record"}
-Save the notes, sources and decisions you'll want again as files in your work folder. Keep them current.
-:::
+> **The lesson: leave the next task a usable record**
+>
+> Save the notes, sources and decisions you'll want again as files in your work folder. Keep them current.
 
 Your work folder is also where the agent learns what you already know. Say Sam's client disputes the planning session on invoice 1003, and the bookkeeping firm agrees to drop it. The firm's confirmation belongs in **Sources**. A short, dated note in **Decisions** can say what was agreed, who confirmed it and where the confirmation lives. When next quarter's invoices arrive, the agent has an answer to start from and a way to check whether it still holds. A bare note saying "drop the planning fee" has the confidence of a rule without saying when it applies.
 
@@ -192,17 +172,13 @@ AI researcher Andrej Karpathy's "LLM Wiki" shows where this can go: the agent ke
 
 ## Where this goes next
 
-::: {.callout-note title="The lesson: start with one real task"}
-A paid plan, a backed-up work folder, one connection and a place for notes are enough to start. Improve the setup in response to work you actually do.
-:::
-
-You now have what most people who say "AI did it" don't. Start using it on one piece of work where you can tell whether the result is any good.
+You now have a paid plan, a backed-up work folder, one connection and a place for notes, which is already more than most people who say "AI did it" ever set up. Start using it on one piece of work where you can tell whether the result is any good, and improve the setup in response to work you actually do.
 
 As your skill grows, you may want more: several agents at once, tools for reviewing their changes, agents from different vendors working side by side. We'll get to all of that later on.
 
 Chapter 4 starts with the loop you just ran: gather context, plan the work, have the agent do it and use feedback to revise. It also shows how to carry what you learn into the next round, with standing instructions, commands and skills, kept together in your project.
 
-[^knowledge-stack]: Michael Quinn, ["The Knowledge Stack: Claude Cowork and the Future of AI Work"](https://msquinn.com/blog/2026/01/17/knowledge-stack/), 17 January 2026, especially "The Bad: The Copy-Paste Tax" and "The Ugly: Context Decay." The difficulties and time spent are my account of one project.
+[^knowledge-stack]: Michael Quinn, ["The Knowledge Stack: Claude Cowork and the Future of AI Work"](https://www.msquinn.com/blog/2026/01/17/knowledge-stack/), 17 January 2026, especially "The Bad: The Copy-Paste Tax" and "The Ugly: Context Decay." The difficulties and time spent are my account of one project.
 
 [^review-tools]: Anthropic, ["Get started with Claude Cowork"](https://support.claude.com/en/articles/13345190-get-started-with-claude-cowork) ("Progress indicators" show each step; outputs can be previewed and downloaded) and ["Use Claude Cowork on web, desktop, and mobile"](https://support.claude.com/en/articles/15520349) ("Preview files Claude creates"), Claude Help Center, accessed 29 November 2026. Anthropic documents no file-by-file comparison of changes in Cowork; its coding app, Claude Code, has one.
 
@@ -242,7 +218,6 @@ Chapter 4 starts with the loop you just ran: gather context, plan the work, have
 
 [^other-sandboxes]: Anthropic, ["Network access for shell commands"](https://claude.com/docs/cowork/guide/network-access.md), Cowork documentation, accessed 29 November 2026; OpenAI, ["ChatGPT Work local security"](https://learn.chatgpt.com/docs/enterprise/chatgpt-work-local-security.md) and ["Sandboxing"](https://learn.chatgpt.com/docs/sandboxing.md), ChatGPT documentation, accessed 27 November 2026. ChatGPT Work applies its own sandbox and approval settings to local files.
 
-
 [^google-monorepo]: Rachel Potvin and Josh Levenberg, ["Why Google Stores Billions of Lines of Code in a Single Repository"](https://doi.org/10.1145/2854146), *Communications of the ACM*, July 2016; Titus Winters, ["Version Control and Branch Management"](https://abseil.io/resources/swe-book/html/ch16.html), in *Software Engineering at Google*, O'Reilly, 2020, which describes "a single repository (monorepo) shared among roughly 50,000 engineers."
 
 [^connectors]: Anthropic, ["Use connectors to extend Claude's capabilities"](https://support.claude.com/en/articles/11176164), Claude Help Center; OpenAI, ["Get started with Work mode"](https://learn.chatgpt.com/docs/get-started-with-work.md), ChatGPT documentation; accessed 27 November 2026. The app labels connectors **Plugins**; Anthropic's help pages still say "connectors."
@@ -250,7 +225,6 @@ Chapter 4 starts with the loop you just ran: gather context, plan the work, have
 [^design]: Anthropic, ["Claude Design"](https://claude.com/product/claude-design), product page, accessed 27 November 2026.
 
 [^scheduled]: Anthropic, ["Schedule recurring tasks in Cowork"](https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-cowork), Claude Help Center; OpenAI, ["Automations"](https://learn.chatgpt.com/docs/automations.md) ("Keep the computer on and the app running when a scheduled task needs local files"); accessed 29 November 2026. Tasks that don't touch your folder can run in the cloud.
-
 
 [^forte]: Tiago Forte, [*Building a Second Brain*](https://www.netgalley.com/catalog/book/248906), Atria Books, 2022; ["The PARA Method"](https://fortelabs.com/blog/para/), Forte Labs, 24 February 2023, updated 15 April 2026.
 
