@@ -71,7 +71,7 @@ A deck could borrow its look from a template. A letter with your name on it has 
 
 A voice guide also expires. Each new generation of models writes differently, with habits of its own, and much of a mature guide turns out to be corrections to the habits of one model. Some of those corrections will be wrong for its successor, and the new model's habits won't be in the guide at all.
 
-So when you change models, redo the guide. Don't carry it across.
+So when you change models, redo the guide. Don't carry it across. A voice guide is only the first piece of a writing setup; a later section looks at the fuller tools people have built around drafting and editing.
 
 ::: {.callout-note title="Tip: finding your voice, and finding it again"}
 The book's repository has a skill for this, `find-your-voice`.[^voice-skill] Add it to Claude under **Plugins > Add > Upload plugin** (Figure 5.2; the desktop app labels uploaded skills as plugins), then start a session in a project with three to five pieces you're proud of, varied in subject. It drafts a one-page guide for the project's Instructions.
@@ -213,6 +213,24 @@ Sam overrules one finding. The check wants "I'd start with your busiest clinic f
 
 ![Claude offers the new skill on a card. **Content** opens the skill for reading before you save it.](images/ch05-save-skill-card.png){#fig-ch05-save-skill-card}
 
+## Tools built for writing
+
+Up to now, this chapter has built its writing setup by hand: a voice guide from `find-your-voice`, a rubric for each document type and a pre-send checklist saved as a skill. You don't have to invent every check yourself. A growing set of open tools packages editorial discipline for agents, and looking at what the best of them do shows what a serious writing toolkit needs.
+
+Most of the early "humanizer" skills started in the wrong place. They hand the agent a list of banned words and punctuation marks, scrub out "delve" and em dashes and call the prose fixed. That treats bad writing as a vocabulary glitch. Good writing is mostly good thinking: who the reader is, what the argument owes them, whether the evidence holds up and where the main point sits. In software design, Paul Bakaus's Impeccable skill from Chapter 4 caught on because it goes past bans, pairing written design rules with targeted revision commands and automated checks. Writing has no single equivalent yet, though a few newer skills are moving that way.
+
+The strongest public writing skills add three habits beyond a voice guide:
+
+- **Diagnose substance before style, and refuse to invent facts.** Addy Osmani's Clarity skill opens a review with a verdict on the full draft, then marks passages `keep`, `revise`, `cut` or `ask-author`, using that last label whenever a better sentence needs a fact only the writer has.[^clarity]
+- **Control how hard the agent edits.** Blue Pencil splits proofreading, light editing, strict editing, rewriting and review into separate modes across fifteen genres. It also pairs its instructions with a small program that compares the original draft against the rewrite, so no number, date, quotation or link vanishes quietly.[^blue-pencil]
+- **Separate personal voice from house style.** Skills like Humanize split a mode that preserves a writer's own quirks from one that conforms to an organization's style guide, and add a proportionality rule: leave a sound draft alone instead of rewriting it to look busy.[^humanize-skill]
+
+Read any third-party skill before you trust it, because even the popular ones hide traps. The most starred humanizer skill on GitHub lets the agent add a fact it knows to be true even when no source mentions it, which breaks grounding on any legal memo, audit letter or client report.[^blader-humanizer] Another popular anti-slop skill bans adverbs, passive voice and signposting outright, flattening technical prose and stripping out transitions.[^stop-slop] Most of these tools still live on GitHub for technical users, though Clarity also offers a free browser editor that checks drafts locally without uploading them, and every one uses the same plain-text skill format Claude and ChatGPT already load.
+
+Alongside agent skills sits an older, quieter tool: deterministic prose linters. Vale is an offline, open-source checker that reads plain text and flags jargon, hedging, passive phrasing, readability spikes and AI clichés through community rule packs such as `vale-ai-tells`.[^vale] Because it runs fixed rules instead of asking a model to judge its own prose, it produces the same findings on every run and enforces approved terminology without spending any of the agent's attention. My own public `writing-tools` repository, which checks every chapter of this book, pairs Vale with a short statistics script that catches stretches where consecutive sentences or paragraphs settle into the same length.[^writing-tools] No linter can spot a weak thesis or a point buried in paragraph seven. It clears the mechanical slips before you read.
+
+Hold any tool you adopt to the rule from earlier in this chapter: fewer standing rules than you think. Bolting a dozen overlapping style guides onto one project crowds the agent and puts conflicting advice in charge of the same sentence. Ask three questions before you install one. Does it let you choose the depth of the edit? Does it force the agent to ask instead of inventing missing facts? And does it keep mechanical checks separate from your editorial judgment? Chapter 6 opens up how skills, scripts and other people's toolkits work under the hood.
+
 ## Keep what you learn
 
 That completes the inner loop: research, an outline, then drafting and editing, around again until you have a piece you're happy to stand behind. Once it goes out, the document is finished, while the evidence it left about your voice and your standards stays behind for the outer loop. Writing leaves more of that evidence than most work, because a single draft can collect dozens of comments.
@@ -233,7 +251,7 @@ This chapter shows a model of writing with agents that is both deeply involved a
 
 The bigger change is that you become an editor first and a drafter second. Noy and Zhang saw the shift in their experiment: ChatGPT moved people's time away from rough drafting and toward generating ideas and editing.[^noy-wp] That's an unusual way to work, and it's an open frontier for quality: what an editor with a tireless drafter can produce, and how good it can get, isn't settled yet. It also builds habits that carry far beyond writing. Querying every claim, asking where it came from, noticing when fluent work is leading you and deciding what to keep and what to cut are the habits of a good reviewer of any agent's work. Writing is where they're cheapest to practice, because the work is in front of you, in words, and you're the only test it has to pass.
 
-Along the way, this chapter saved a voice guide and a pre-send check, treating a skill as a saved prompt. Chapter 6 shows what a skill really is, and how skills and your connected sources give an agent the context a new colleague would need on their first day.
+Along the way, this chapter saved a voice guide and a pre-send check and looked at the writing tools others have published, leaving the machinery behind them closed. Chapter 6 opens a skill up, adds scripts and connected sources and shows how to assemble a toolkit that gives an agent the context a new colleague would need on their first day.
 
 [^writing-essay]: For a fuller response to the public debate around AI detectors, literary prizes and creative authorship, see Michael Quinn, ["Everyone should be writing with AI"](https://www.msquinn.com/blog/2026/12/03/everyone-should-be-writing-with-ai/), 3 December 2026.
 
@@ -330,3 +348,17 @@ Along the way, this chapter saved a voice guide and a pre-send check, treating a
 [^noy]: Shakked Noy and Whitney Zhang, ["Experimental evidence on the productivity effects of generative artificial intelligence"](https://doi.org/10.1126/science.adh2586), *Science* 381, no. 6654 (2023): 187–192. 453 college-educated professionals, among them marketers, grant writers, consultants and managers, each did two 20- to 30-minute writing tasks from their own occupation; with ChatGPT, time fell 40 percent and blinded graders' ratings rose 18 percent.
 
 [^noy-wp]: Noy and Zhang, ["Experimental Evidence on the Productivity Effects of Generative Artificial Intelligence"](https://economics.mit.edu/sites/default/files/inline-files/Noy_Zhang_1.pdf), working paper, March 2023: the share of time on rough drafting "falls by more than half" and the share on editing "more than doubles."
+
+[^clarity]: Addy Osmani, [Clarity](https://github.com/addyosmani/clarity) and the [Clarity Writing Editor](https://clarity.addy.ie/app/), MIT license, accessed 14 December 2026.
+
+[^blue-pencil]: Daniel Dewhurst, [Blue Pencil](https://github.com/danjdewhurst/blue-pencil), MIT license, accessed 14 December 2026; successor to `forjd/better-writing`.
+
+[^humanize-skill]: Amin (`ameenmo`), [humanize-skill](https://github.com/ameenmo/humanize-skill), MIT license, accessed 14 December 2026.
+
+[^blader-humanizer]: Siqi Chen (`blader`), [humanizer](https://github.com/blader/humanizer), v5.0.0 `SKILL.md` ("How to edit," step 2), MIT license, accessed 14 December 2026.
+
+[^stop-slop]: Hardik Pandya, [stop-slop](https://github.com/hardikpandya/stop-slop), MIT license, accessed 14 December 2026.
+
+[^vale]: [Vale](https://vale.sh/) ([github.com/vale-cli/vale](https://github.com/vale-cli/vale)) and [`vale-ai-tells`](https://github.com/tbhb/vale-ai-tells), both MIT license, accessed 14 December 2026.
+
+[^writing-tools]: Michael Quinn, [`writing-tools`](https://github.com/michaelquinn32/writing-tools), MIT license, accessed 14 December 2026.
