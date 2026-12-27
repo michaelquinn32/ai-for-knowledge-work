@@ -1,0 +1,41 @@
+visit_id,date,day,shift,forms_started,desk_minutes,retyped_fields,notes
+W1-001,2027-01-11,Monday,AM,1,24,8,insurance card scanned twice
+W1-002,2027-01-11,Monday,AM,1,19,6,
+W1-003,2027-01-11,Monday,AM,1,22,7,
+W1-004,2027-01-11,Monday,AM,1,27,9,online form did not carry over medical history
+W1-005,2027-01-11,Monday,AM,1,20,7,
+W1-006,2027-01-11,Monday,PM,1,18,6,
+W1-007,2027-01-11,Monday,PM,1,23,8,
+W1-008,2027-01-11,Monday,PM,1,21,7,
+W1-009,2027-01-11,Monday,PM,1,25,8,clipboard handwriting clarified at desk
+W1-010,2027-01-12,Tuesday,AM,1,20,6,
+W1-011,2027-01-12,Tuesday,AM,1,22,7,
+W1-012,2027-01-12,Tuesday,AM,1,17,5,completed online form cleanly except emergency contact
+W1-013,2027-01-12,Tuesday,AM,1,24,8,
+W1-014,2027-01-12,Tuesday,PM,1,21,7,
+W1-015,2027-01-12,Tuesday,PM,1,26,9,secondary insurance re-entered manually
+W1-016,2027-01-12,Tuesday,PM,1,19,6,
+W1-017,2027-01-12,Tuesday,PM,1,22,7,
+W1-018,2027-01-13,Wednesday,AM,1,21,7,
+W1-019,2027-01-13,Wednesday,AM,1,25,8,
+W1-020,2027-01-13,Wednesday,AM,1,18,6,
+W1-021,2027-01-13,Wednesday,AM,1,23,7,
+W1-022,2027-01-13,Wednesday,PM,1,20,7,
+W1-023,2027-01-13,Wednesday,PM,1,24,8,
+W1-024,2027-01-13,Wednesday,PM,1,19,6,
+W1-025,2027-01-13,Wednesday,PM,1,22,7,
+W1-026,2027-01-14,Thursday,AM,1,20,6,
+W1-027,2027-01-14,Thursday,AM,1,26,9,full clipboard re-entry; online link expired
+W1-028,2027-01-14,Thursday,AM,1,21,7,
+W1-029,2027-01-14,Thursday,AM,1,18,6,
+W1-030,2027-01-14,Thursday,PM,1,23,8,
+W1-031,2027-01-14,Thursday,PM,1,22,7,
+W1-032,2027-01-14,Thursday,PM,1,19,6,
+W1-033,2027-01-15,Friday,AM,1,21,7,
+W1-034,2027-01-15,Friday,AM,1,25,8,
+W1-035,2027-01-15,Friday,AM,1,17,5,
+W1-036,2027-01-15,Friday,AM,1,22,7,
+W1-037,2027-01-15,Friday,PM,1,24,8,
+W1-038,2027-01-15,Friday,PM,1,20,7,
+W1-039,2027-01-15,Friday,PM,1,19,6,
+W1-040,2027-01-15,Friday,PM,1,21,7,

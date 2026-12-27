@@ -15,6 +15,7 @@ request.
 | [`examples/ch03-invoice-review/`](examples/ch03-invoice-review/) | Chapter 3, Step 5 | A sample matter folder for your first real task: three invoices and the fee schedule they should match. |
 | [`examples/ch04-client-deck/`](examples/ch04-client-deck/) | Chapter 4 | A sample proposal folder: a fictional client's request and public material, plus a consultant's biography, past work, standard offer and brand. Replace the `About me` files with your own. |
 | [`examples/ch05-proposal-letter/`](examples/ch05-proposal-letter/) | Chapter 5 | The follow-up letter request for the Chapter 4 proposal, plus three sample letters and notes for building a voice guide. Copy its `Sources/` into your Chapter 4 folder after finishing the deck. |
+| [`examples/ch06-weekly-pilot-report/`](examples/ch06-weekly-pilot-report/) | Chapter 6 | Anonymized Week 1 and Week 2 front-desk logs from Westside Clinic, Dana's Friday emails, Sam's Chapter 5 voice guide and the hand-checked Week 1 baseline for building and testing `pilot-tally`. |
 
 To use an example, download the repository (**Code > Download ZIP** on GitHub),
 copy the example's `SAMPLE - …` folder into your work folder and follow the
@@ -29,9 +30,8 @@ All sample data is fictional. No real supplier, client or agreement is described
 | [`skills/find-your-voice/`](skills/find-your-voice/) | Chapter 5 | Builds a one-page voice guide from samples of your own writing, by comparing them with the model's default prose. Run it again when you change models. |
 
 A skill is a folder with a `SKILL.md` file. To use one in the Claude app, download the
-repository, compress the skill's folder into a ZIP file, then choose **Customize >
-Skills > + > Create skill > Upload a skill**. In Claude Code, copy the folder into your
-skills folder instead.
+repository, compress the skill's folder into a ZIP file, then choose **Plugins > Add >
+Upload plugin**. In Claude Code, copy the folder into your skills folder instead.
 
 ## License
 

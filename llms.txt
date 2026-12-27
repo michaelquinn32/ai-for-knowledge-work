@@ -13,6 +13,7 @@ Each chapter is available as plain Markdown, ready to load into your own tools.
 - [Not just a chat app](https://ai-for-knowledge-work.com/md/not-just-a-chat-app.md)
 - [The core loop](https://ai-for-knowledge-work.com/md/core-loop.md)
 - [Writing with AI](https://ai-for-knowledge-work.com/md/writing-with-ai.md)
+- [Build your own tools](https://ai-for-knowledge-work.com/md/build-your-own-tools.md)
 
 ## Optional
 

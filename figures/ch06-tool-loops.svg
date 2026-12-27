@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" width="900" height="440" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Two loops for building and maintaining your toolkit: a fast inner loop for shipping a skill early, testing behavior in a fresh chat and moving exact steps into scripts; and a slower outer loop for auditing sessions, pruning stale rules and rewriting bloated tools</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00adb5"/></marker>
+  </defs>
+  <rect width="900" height="440" fill="#ffffff"/>
+
+  <!-- Inner loop panel -->
+  <text x="40" y="38" font-size="12" font-weight="700" letter-spacing="1.5" fill="#087b82">INNER LOOP · BUILDING ONE TOOL</text>
+  <rect x="30" y="52" width="400" height="356" rx="8" fill="#f4f6f7" stroke="#00adb5" stroke-width="1.6"/>
+
+  <rect x="56" y="76" width="348" height="62" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="74" y="102" font-size="14" font-weight="700" fill="#1e1e1e">1. Save from a real job</text>
+  <text x="74" y="122" font-size="12.5" fill="#5b6168">strip client details; keep the method</text>
+
+  <rect x="56" y="160" width="348" height="62" rx="6" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.5"/>
+  <text x="74" y="186" font-size="14" font-weight="700" fill="#1e1e1e">2. Ship early to yourself</text>
+  <text x="74" y="206" font-size="12.5" fill="#5b6168">test in a fresh chat; be your own primary user</text>
+
+  <rect x="56" y="244" width="348" height="62" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="74" y="270" font-size="14" font-weight="700" fill="#1e1e1e">3. Lock down exact steps</text>
+  <text x="74" y="290" font-size="12.5" fill="#5b6168">move repeatable math into a tested script</text>
+
+  <rect x="56" y="328" width="348" height="58" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="74" y="353" font-size="14" font-weight="700" fill="#1e1e1e">4. Fold friction back in</text>
+  <text x="74" y="372" font-size="12.5" fill="#5b6168">add edge cases and known test cases</text>
+
+  <g stroke="#00adb5" stroke-width="1.8" fill="none" marker-end="url(#arrowAccent)">
+    <line x1="230" y1="138" x2="230" y2="156"/>
+    <line x1="230" y1="222" x2="230" y2="240"/>
+    <line x1="230" y1="306" x2="230" y2="324"/>
+  </g>
+  <path d="M56,357 C36,357 36,191 52,191" stroke="#00adb5" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrowAccent)"/>
+
+  <!-- Outer loop panel -->
+  <text x="480" y="38" font-size="12" font-weight="700" letter-spacing="1.5" fill="#6b7178">OUTER LOOP · MAINTAINING THE LIBRARY</text>
+  <rect x="470" y="52" width="400" height="356" rx="8" fill="#f4f6f7" stroke="#6b7178" stroke-width="1.6"/>
+
+  <rect x="496" y="76" width="348" height="62" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="514" y="102" font-size="14" font-weight="700" fill="#1e1e1e">1. Notice drift and cruft</text>
+  <text x="514" y="122" font-size="12.5" fill="#5b6168">model upgrades, skipped steps, overlapping skills</text>
+
+  <rect x="496" y="160" width="348" height="62" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="514" y="186" font-size="14" font-weight="700" fill="#1e1e1e">2. Audit against real runs</text>
+  <text x="514" y="206" font-size="12.5" fill="#5b6168">check recent sessions or run prompt audits</text>
+
+  <rect x="496" y="244" width="348" height="62" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="514" y="270" font-size="14" font-weight="700" fill="#1e1e1e">3. Prune, merge or rewrite</text>
+  <text x="514" y="290" font-size="12.5" fill="#5b6168">cut stale workarounds; rewrite bloated skills</text>
+
+  <rect x="496" y="328" width="348" height="58" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="514" y="353" font-size="14" font-weight="700" fill="#1e1e1e">4. Re-verify on a fresh chat</text>
+  <text x="514" y="372" font-size="12.5" fill="#5b6168">confirm the leaner tool still passes your checks</text>
+
+  <g stroke="#5b6168" stroke-width="1.8" fill="none" marker-end="url(#arrow)">
+    <line x1="670" y1="138" x2="670" y2="156"/>
+    <line x1="670" y1="222" x2="670" y2="240"/>
+    <line x1="670" y1="306" x2="670" y2="324"/>
+  </g>
+  <path d="M844,357 C864,357 864,107 848,107" stroke="#5b6168" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#arrow)"/>
+
+  <!-- Bridge arrow between inner and outer -->
+  <path d="M430,200 L466,200" stroke="#5b6168" stroke-width="2" fill="none" marker-end="url(#arrow)"/>
+  <path d="M470,280 L434,280" stroke="#00adb5" stroke-width="2" fill="none" marker-end="url(#arrowAccent)"/>
+</svg>

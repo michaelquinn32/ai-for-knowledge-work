@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" width="900" height="400" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Work split so that reading and acting never meet: a collector reads untrusted messages and can only save notes; a writer gets the notes with no tools at all; a last session can only save a draft; a person reads it and sends it</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+  </defs>
+  <rect width="900" height="400" fill="#ffffff"/>
+
+  <rect x="20" y="110" width="150" height="110" rx="6" fill="#fdf1e1" stroke="#e0902f" stroke-width="1.6"/>
+  <g text-anchor="middle">
+    <text x="95" y="140" font-size="14" font-weight="700" fill="#1e1e1e">Content you</text>
+    <text x="95" y="158" font-size="14" font-weight="700" fill="#1e1e1e">don't control</text>
+    <text x="95" y="184" font-size="12" fill="#5b6168">channels, threads,</text>
+    <text x="95" y="200" font-size="12" fill="#5b6168">meeting notes</text>
+  </g>
+
+  <g>
+    <rect x="210" y="110" width="150" height="110" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.6"/>
+    <rect x="400" y="110" width="150" height="110" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.6"/>
+    <rect x="590" y="110" width="150" height="110" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.6"/>
+    <rect x="780" y="110" width="100" height="110" rx="6" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.6"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="285" y="140" font-size="15" font-weight="700" fill="#1e1e1e">Collector</text>
+    <text x="285" y="166" font-size="12" fill="#5b6168">can search and read</text>
+    <text x="285" y="183" font-size="12" fill="#5b6168">can save notes</text>
+    <text x="285" y="200" font-size="12" fill="#b0581a">can't post or send</text>
+
+    <text x="475" y="140" font-size="15" font-weight="700" fill="#1e1e1e">Writer</text>
+    <text x="475" y="166" font-size="12" fill="#5b6168">gets the saved notes</text>
+    <text x="475" y="183" font-size="12" fill="#b0581a">no connectors</text>
+    <text x="475" y="200" font-size="12" fill="#b0581a">no tools at all</text>
+
+    <text x="665" y="140" font-size="15" font-weight="700" fill="#1e1e1e">Drafter</text>
+    <text x="665" y="166" font-size="12" fill="#5b6168">gets the finished text</text>
+    <text x="665" y="183" font-size="12" fill="#5b6168">can save one draft</text>
+    <text x="665" y="200" font-size="12" fill="#b0581a">can't send</text>
+
+    <text x="830" y="148" font-size="15" font-weight="700" fill="#1e1e1e">You</text>
+    <text x="830" y="174" font-size="12" fill="#5b6168">read it,</text>
+    <text x="830" y="191" font-size="12" fill="#5b6168">then send</text>
+  </g>
+
+  <g stroke="#5b6168" stroke-width="1.8" fill="none" marker-end="url(#arrow)">
+    <path d="M170,165 L206,165"/>
+    <path d="M360,165 L396,165"/>
+    <path d="M550,165 L586,165"/>
+    <path d="M740,165 L776,165"/>
+  </g>
+
+  <!-- the two halves of the rule -->
+  <path d="M210,250 L360,250" stroke="#e0902f" stroke-width="3"/>
+  <path d="M400,250 L740,250" stroke="#00adb5" stroke-width="3"/>
+  <g text-anchor="middle" font-size="12" font-weight="700" letter-spacing="1.2">
+    <text x="285" y="276" fill="#8f5a12">READS UNTRUSTED</text>
+    <text x="285" y="294" fill="#8f5a12">CONTENT: CAN'T ACT</text>
+    <text x="570" y="276" fill="#087b82">SEE ONLY THE SAVED NOTES:</text>
+    <text x="570" y="294" fill="#087b82">NOTHING NEW TO MISLEAD THEM</text>
+  </g>
+  <text x="450" y="350" font-size="13" text-anchor="middle" fill="#5b6168">Three separate sessions, each given only the tools its stage needs.</text>
+</svg>
