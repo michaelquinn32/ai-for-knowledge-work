@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 205" width="760" height="205" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Back and forth in a bounded loop: a drafting step and checking step iterate until a concrete test passes or a retry cap hits</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00adb5"/></marker>
+  </defs>
+  <rect width="760" height="205" fill="#ffffff"/>
+  <text x="24" y="28" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#087b82">BACK AND FORTH IN A BOUNDED LOOP · REVISE UNTIL A CHECK PASSES</text>
+
+  <!-- Brief -->
+  <rect x="24" y="54" width="132" height="64" rx="7" fill="#f4f6f7" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="90" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#1e1e1e">Brief &amp; rules</text>
+  <text x="90" y="101" text-anchor="middle" font-size="11.5" fill="#5b6168">goal + pass criteria</text>
+
+  <line x1="156" y1="86" x2="194" y2="86" stroke="#5b6168" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Drafting step -->
+  <rect x="196" y="54" width="154" height="64" rx="7" fill="#f4f6f7" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="273" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#1e1e1e">Drafting step</text>
+  <text x="273" y="101" text-anchor="middle" font-size="11.5" fill="#5b6168">write or revise output</text>
+
+  <line x1="350" y1="86" x2="394" y2="86" stroke="#00adb5" stroke-width="2" marker-end="url(#arrowAccent)"/>
+
+  <!-- Checking step -->
+  <rect x="396" y="54" width="160" height="64" rx="7" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.8"/>
+  <text x="476" y="82" text-anchor="middle" font-size="13" font-weight="700" fill="#087b82">Checking step</text>
+  <text x="476" y="101" text-anchor="middle" font-size="11.5" fill="#1e1e1e">test against concrete bar</text>
+
+  <!-- Pass arrow -->
+  <line x1="556" y1="86" x2="614" y2="86" stroke="#5b6168" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <text x="585" y="76" text-anchor="middle" font-size="11" font-weight="700" fill="#5b6168">pass</text>
+
+  <!-- Done -->
+  <rect x="616" y="58" width="120" height="56" rx="7" fill="#ffffff" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="676" y="84" text-anchor="middle" font-size="13" font-weight="700" fill="#1e1e1e">Ready</text>
+  <text x="676" y="101" text-anchor="middle" font-size="11" fill="#5b6168">or stop at cap</text>
+
+  <!-- Feedback return loop -->
+  <path d="M476,118 L476,158 L273,158 L273,120" fill="none" stroke="#00adb5" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowAccent)"/>
+  <rect x="292" y="144" width="166" height="26" rx="4" fill="#ffffff"/>
+  <text x="375" y="161" text-anchor="middle" font-size="11.5" font-weight="700" fill="#087b82">fail · specific notes (capped)</text>
+  <text x="375" y="191" text-anchor="middle" font-size="11" fill="#5b6168">Always set a clear retry limit so the loop cannot spin forever</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 236" width="760" height="236" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Planned on the fly: a lead agent inspects an unpredictable request, splits it into sub-tasks for workers and combines the results</title>
+  <defs>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00adb5"/></marker>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+  </defs>
+  <rect width="760" height="236" fill="#ffffff"/>
+  <text x="24" y="28" font-size="11.5" font-weight="700" letter-spacing="1.1" fill="#087b82">PLANNED ON THE FLY · A LEAD AGENT CHOOSES THE SUB-TASKS AT RUN TIME</text>
+
+  <!-- Request -->
+  <rect x="24" y="96" width="128" height="68" rx="7" fill="#f4f6f7" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="88" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#1e1e1e">Open request</text>
+  <text x="88" y="145" text-anchor="middle" font-size="11.5" fill="#5b6168">steps unknown upfront</text>
+
+  <line x1="152" y1="130" x2="180" y2="130" stroke="#5b6168" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Lead planner -->
+  <rect x="182" y="90" width="144" height="80" rx="7" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.8"/>
+  <text x="254" y="120" text-anchor="middle" font-size="13" font-weight="700" fill="#087b82">Lead agent</text>
+  <text x="254" y="139" text-anchor="middle" font-size="11.5" fill="#1e1e1e">splits request into</text>
+  <text x="254" y="154" text-anchor="middle" font-size="11.5" fill="#1e1e1e">right-sized tasks</text>
+
+  <!-- Dynamic dispatch arrows (dashed to show chosen at runtime) -->
+  <path d="M326,114 C354,114 358,68 388,68" fill="none" stroke="#00adb5" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrowAccent)"/>
+  <line x1="326" y1="130" x2="388" y2="130" stroke="#00adb5" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrowAccent)"/>
+  <path d="M326,146 C354,146 358,192 388,192" fill="none" stroke="#00adb5" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrowAccent)"/>
+
+  <!-- Worker cards -->
+  <rect x="390" y="44" width="166" height="48" rx="7" fill="#ffffff" stroke="#00adb5" stroke-width="1.4"/>
+  <text x="473" y="65" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e1e1e">Worker 1</text>
+  <text x="473" y="82" text-anchor="middle" font-size="11" fill="#5b6168">check public filings</text>
+
+  <rect x="390" y="106" width="166" height="48" rx="7" fill="#ffffff" stroke="#00adb5" stroke-width="1.4"/>
+  <text x="473" y="127" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e1e1e">Worker 2</text>
+  <text x="473" y="144" text-anchor="middle" font-size="11" fill="#5b6168">scan prior client notes</text>
+
+  <rect x="390" y="168" width="166" height="48" rx="7" fill="#ffffff" stroke="#00adb5" stroke-width="1.4"/>
+  <text x="473" y="189" text-anchor="middle" font-size="12.5" font-weight="700" fill="#1e1e1e">Worker 3</text>
+  <text x="473" y="206" text-anchor="middle" font-size="11" fill="#5b6168">pull industry benchmarks</text>
+
+  <!-- Return arrows -->
+  <path d="M556,68 C584,68 588,118 614,118" fill="none" stroke="#5b6168" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <line x1="556" y1="130" x2="614" y2="130" stroke="#5b6168" stroke-width="1.8" marker-end="url(#arrow)"/>
+  <path d="M556,192 C584,192 588,142 614,142" fill="none" stroke="#5b6168" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Synthesis -->
+  <rect x="616" y="96" width="120" height="68" rx="7" fill="#f4f6f7" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="676" y="125" text-anchor="middle" font-size="13" font-weight="700" fill="#1e1e1e">Synthesize</text>
+  <text x="676" y="145" text-anchor="middle" font-size="11.5" fill="#5b6168">one brief</text>
+</svg>

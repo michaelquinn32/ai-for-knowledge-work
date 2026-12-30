@@ -12,10 +12,10 @@ The book is free to read here, and always will be.
 ## Status
 
 The book is a work in progress, published as chapters finish. The
-[Introduction](introduction.qmd), Part I (Core concepts) and the first three chapters of
-Part II (Agentic workflows) are online now, taking you from setup through the core work
-loop, writing with agents and building your own skills, scripts and connectors. Once the
-book is complete, it will also be available on Leanpub.
+[Introduction](introduction.qmd), Part I (Core concepts) and all of Part II (Agentic
+workflows) are online now, taking you from setup through the core work loop, writing with
+agents, building your own skills, scripts and connectors and self-review with subagents.
+Once the book is complete, it will also be available on Leanpub.
 
 ## How it was written
 

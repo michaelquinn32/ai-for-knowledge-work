@@ -1,0 +1,40 @@
+visit_id,date,day,shift,forms_started,desk_minutes,retyped_fields,notes
+W3-001,2027-01-25,Monday,AM,1,21,5,first morning on new tablet check-in; BluePeak card did not auto-fill
+W3-002,2027-01-25,Monday,AM,1,19,4,
+W3-003,2027-01-25,Monday,AM,1,20,5,BluePeak insurance fields typed manually
+W3-004,2027-01-25,Monday,AM,1,18,4,
+W3-005,2027-01-25,Monday,PM,1,19,4,patient asked for paper backup; staff walked through tablet
+W3-006,2027-01-25,Monday,PM,1,17,3,
+W3-007,2027-01-25,Monday,PM,1,20,5,BluePeak card rejected by scanner
+W3-008,2027-01-25,Monday,PM,1,18,4,
+W3-009,2027-01-26,Tuesday,AM,1,19,4,BluePeak still failing auto-fill
+W3-010,2027-01-26,Tuesday,AM,1,17,3,
+W3-011,2027-01-26,Tuesday,AM,1,18,4,
+W3-012,2027-01-26,Tuesday,AM,1,16,3,
+W3-013,2027-01-26,Tuesday,PM,1,19,4,local Medicaid ID retyped manually
+W3-014,2027-01-26,Tuesday,PM,1,17,3,
+W3-015,2027-01-26,Tuesday,PM,1,18,4,
+W3-016,2027-01-26,Tuesday,PM,1,16,3,
+W3-017,2027-01-27,Wednesday,AM,1,18,4,BluePeak patch not live yet
+W3-018,2027-01-27,Wednesday,AM,1,16,3,
+W3-019,2027-01-27,Wednesday,AM,1,17,3,
+W3-020,2027-01-27,Wednesday,AM,1,15,2,
+W3-021,2027-01-27,Wednesday,PM,1,15,2,vendor enabled BluePeak fix at 1:15 PM
+W3-022,2027-01-27,Wednesday,PM,1,16,3,
+W3-023,2027-01-27,Wednesday,PM,1,15,2,
+W3-024,2027-01-27,Wednesday,PM,1,17,3,local Medicaid plan still requires manual entry
+W3-025,2027-01-28,Thursday,AM,1,15,2,
+W3-026,2027-01-28,Thursday,AM,1,14,2,
+W3-027,2027-01-28,Thursday,AM,1,16,3,
+W3-028,2027-01-28,Thursday,AM,1,15,2,
+W3-029,2027-01-28,Thursday,PM,1,16,3,
+W3-030,2027-01-28,Thursday,PM,1,14,2,
+W3-031,2027-01-28,Thursday,PM,1,15,2,
+W3-032,2027-01-29,Friday,AM,1,15,2,
+W3-033,2027-01-29,Friday,AM,1,14,2,
+W3-034,2027-01-29,Friday,AM,1,16,3,local Medicaid plan manual entry
+W3-035,2027-01-29,Friday,AM,1,15,2,
+W3-036,2027-01-29,Friday,PM,1,14,2,
+W3-037,2027-01-29,Friday,PM,1,15,2,
+W3-038,2027-01-29,Friday,PM,1,16,3,
+W3-039,2027-01-29,Friday,PM,1,14,2,

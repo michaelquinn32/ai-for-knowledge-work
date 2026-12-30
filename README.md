@@ -16,6 +16,7 @@ request.
 | [`examples/ch04-client-deck/`](examples/ch04-client-deck/) | Chapter 4 | A sample proposal folder: a fictional client's request and public material, plus a consultant's biography, past work, standard offer and brand. Replace the `About me` files with your own. |
 | [`examples/ch05-proposal-letter/`](examples/ch05-proposal-letter/) | Chapter 5 | The follow-up letter request for the Chapter 4 proposal, plus three sample letters and notes for building a voice guide. Copy its `Sources/` into your Chapter 4 folder after finishing the deck. |
 | [`examples/ch06-weekly-pilot-report/`](examples/ch06-weekly-pilot-report/) | Chapter 6 | Anonymized Week 1 and Week 2 front-desk logs from Westside Clinic, Dana's Friday emails, Sam's Chapter 5 voice guide and the hand-checked Week 1 baseline for building and testing `pilot-tally`. |
+| [`examples/ch07-mid-pilot-review/`](examples/ch07-mid-pilot-review/) | Chapter 7 | Six weekly anonymized Westside Clinic logs, Dana's seven emails, the partners' rollout criteria, three narrow reviewer rubrics and Sam's unreviewed mid-pilot draft for running the four-stage specialist review pipeline. |
 
 To use an example, download the repository (**Code > Download ZIP** on GitHub),
 copy the example's `SAMPLE - …` folder into your work folder and follow the

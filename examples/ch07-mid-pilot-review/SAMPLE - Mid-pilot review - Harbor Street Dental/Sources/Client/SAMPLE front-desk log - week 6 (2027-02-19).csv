@@ -1,0 +1,43 @@
+visit_id,date,day,shift,forms_started,desk_minutes,retyped_fields,notes
+W6-001,2027-02-15,Monday,AM,1,14,2,
+W6-002,2027-02-15,Monday,AM,1,13,2,
+W6-003,2027-02-15,Monday,AM,1,15,2,
+W6-004,2027-02-15,Monday,AM,1,14,2,
+W6-005,2027-02-15,Monday,AM,1,13,1,completed online form in advance
+W6-006,2027-02-15,Monday,PM,1,15,3,local Medicaid plan manual entry
+W6-007,2027-02-15,Monday,PM,1,14,2,
+W6-008,2027-02-15,Monday,PM,1,13,2,
+W6-009,2027-02-15,Monday,PM,1,14,2,
+W6-010,2027-02-16,Tuesday,AM,1,13,2,
+W6-011,2027-02-16,Tuesday,AM,1,14,2,
+W6-012,2027-02-16,Tuesday,AM,1,15,2,
+W6-013,2027-02-16,Tuesday,AM,1,13,1,completed online form in advance
+W6-014,2027-02-16,Tuesday,PM,1,14,2,
+W6-015,2027-02-16,Tuesday,PM,1,15,3,local Medicaid plan manual entry
+W6-016,2027-02-16,Tuesday,PM,1,14,2,
+W6-017,2027-02-16,Tuesday,PM,1,13,2,
+W6-018,2027-02-17,Wednesday,AM,1,14,2,
+W6-019,2027-02-17,Wednesday,AM,1,13,2,
+W6-020,2027-02-17,Wednesday,AM,1,15,2,
+W6-021,2027-02-17,Wednesday,AM,1,14,2,
+W6-022,2027-02-17,Wednesday,PM,1,14,2,
+W6-023,2027-02-17,Wednesday,PM,1,13,2,
+W6-024,2027-02-17,Wednesday,PM,1,15,3,local Medicaid plan manual entry
+W6-025,2027-02-17,Wednesday,PM,1,14,2,
+W6-026,2027-02-18,Thursday,AM,1,13,2,
+W6-027,2027-02-18,Thursday,AM,1,14,2,
+W6-028,2027-02-18,Thursday,AM,1,15,2,
+W6-029,2027-02-18,Thursday,AM,1,13,1,completed online form in advance
+W6-030,2027-02-18,Thursday,PM,1,14,2,
+W6-031,2027-02-18,Thursday,PM,1,14,2,
+W6-032,2027-02-18,Thursday,PM,1,15,3,local Medicaid plan manual entry
+W6-033,2027-02-18,Thursday,PM,1,13,2,
+W6-034,2027-02-19,Friday,AM,1,14,2,
+W6-035,2027-02-19,Friday,AM,1,13,2,
+W6-036,2027-02-19,Friday,AM,1,15,2,
+W6-037,2027-02-19,Friday,AM,1,14,2,
+W6-038,2027-02-19,Friday,PM,1,14,2,
+W6-039,2027-02-19,Friday,PM,1,13,2,
+W6-040,2027-02-19,Friday,PM,1,15,3,local Medicaid plan manual entry
+W6-041,2027-02-19,Friday,PM,1,14,2,
+W6-042,2027-02-19,Friday,PM,1,13,1,completed online form in advance

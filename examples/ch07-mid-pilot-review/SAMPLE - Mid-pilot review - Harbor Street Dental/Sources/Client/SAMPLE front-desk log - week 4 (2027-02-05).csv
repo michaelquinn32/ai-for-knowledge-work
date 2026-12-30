@@ -1,0 +1,42 @@
+visit_id,date,day,shift,forms_started,desk_minutes,retyped_fields,notes
+W4-001,2027-02-01,Monday,AM,1,15,2,
+W4-002,2027-02-01,Monday,AM,1,14,2,
+W4-003,2027-02-01,Monday,AM,1,16,3,local Medicaid plan manual entry
+W4-004,2027-02-01,Monday,AM,1,13,2,
+W4-005,2027-02-01,Monday,AM,1,15,2,
+W4-006,2027-02-01,Monday,PM,1,14,2,
+W4-007,2027-02-01,Monday,PM,1,15,2,
+W4-008,2027-02-01,Monday,PM,1,13,2,
+W4-009,2027-02-01,Monday,PM,1,16,3,
+W4-010,2027-02-02,Tuesday,AM,1,14,2,
+W4-011,2027-02-02,Tuesday,AM,1,13,2,
+W4-012,2027-02-02,Tuesday,AM,1,15,2,
+W4-013,2027-02-02,Tuesday,AM,1,14,2,
+W4-014,2027-02-02,Tuesday,PM,1,16,3,local Medicaid plan manual entry
+W4-015,2027-02-02,Tuesday,PM,1,14,2,
+W4-016,2027-02-02,Tuesday,PM,1,13,1,completed online form in advance
+W4-017,2027-02-02,Tuesday,PM,1,15,2,
+W4-018,2027-02-03,Wednesday,AM,1,14,2,
+W4-019,2027-02-03,Wednesday,AM,1,15,2,
+W4-020,2027-02-03,Wednesday,AM,1,13,2,
+W4-021,2027-02-03,Wednesday,AM,1,14,2,
+W4-022,2027-02-03,Wednesday,PM,1,15,3,guardian consent signed at desk
+W4-023,2027-02-03,Wednesday,PM,1,14,2,
+W4-024,2027-02-03,Wednesday,PM,1,13,2,
+W4-025,2027-02-03,Wednesday,PM,1,16,3,local Medicaid plan manual entry
+W4-026,2027-02-04,Thursday,AM,1,14,2,
+W4-027,2027-02-04,Thursday,AM,1,13,2,
+W4-028,2027-02-04,Thursday,AM,1,15,2,
+W4-029,2027-02-04,Thursday,AM,1,14,2,
+W4-030,2027-02-04,Thursday,PM,1,15,3,
+W4-031,2027-02-04,Thursday,PM,1,13,2,
+W4-032,2027-02-04,Thursday,PM,1,14,2,
+W4-033,2027-02-04,Thursday,PM,1,15,2,
+W4-034,2027-02-05,Friday,AM,1,14,2,
+W4-035,2027-02-05,Friday,AM,1,13,1,completed online form in advance
+W4-036,2027-02-05,Friday,AM,1,15,3,local Medicaid plan manual entry
+W4-037,2027-02-05,Friday,AM,1,14,2,
+W4-038,2027-02-05,Friday,PM,1,15,2,
+W4-039,2027-02-05,Friday,PM,1,14,2,
+W4-040,2027-02-05,Friday,PM,1,16,3,
+W4-041,2027-02-05,Friday,PM,1,13,2,

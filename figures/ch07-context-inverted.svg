@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" width="900" height="410" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Context engineering inverted: drafting sessions load full project history, prior decisions and conversation threads (the Elephant), while independent review strips away the drafting chat and sibling reviews so a fresh subagent sees only the artifact, one narrow rubric and allowed sources (the Goldfish)</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00adb5"/></marker>
+  </defs>
+  <rect width="900" height="410" fill="#ffffff"/>
+
+  <!-- Left panel: Drafting (Elephant) -->
+  <text x="36" y="36" font-size="12" font-weight="700" letter-spacing="1.5" fill="#6b7178">DRAFTING · MAXIMIZE RELEVANT CONTEXT</text>
+  <rect x="30" y="50" width="388" height="330" rx="8" fill="#f4f6f7" stroke="#6b7178" stroke-width="1.6"/>
+
+  <rect x="52" y="72" width="344" height="44" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.3"/>
+  <text x="68" y="99" font-size="13.5" font-weight="700" fill="#1e1e1e">Standing instructions &amp; full project history</text>
+
+  <rect x="52" y="128" width="344" height="44" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.3"/>
+  <text x="68" y="155" font-size="13.5" font-weight="700" fill="#1e1e1e">Your drafting chat, trade-offs &amp; intent</text>
+
+  <rect x="52" y="184" width="344" height="44" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.3"/>
+  <text x="68" y="211" font-size="13.5" font-weight="700" fill="#1e1e1e">Outline, background notes &amp; source files</text>
+
+  <rect x="52" y="246" width="344" height="46" rx="6" fill="#eef1f3" stroke="#5b6168" stroke-width="1.4"/>
+  <text x="68" y="274" font-size="13.5" font-weight="700" fill="#1e1e1e">Drafting session ("Elephant")</text>
+
+  <text x="52" y="320" font-size="12.5" fill="#5b6168">Great for producing a coherent first draft.</text>
+  <text x="52" y="340" font-size="12.5" fill="#5b6168">Blind to gaps because it knows what you meant.</text>
+  <text x="52" y="360" font-size="12.5" fill="#5b6168">A conversation fork inherits the same blind spots.</text>
+
+  <!-- Center artifact transfer -->
+  <line x1="418" y1="215" x2="478" y2="215" stroke="#00adb5" stroke-width="2.2" marker-end="url(#arrowAccent)"/>
+  <rect x="424" y="168" width="52" height="36" rx="4" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.3"/>
+  <text x="450" y="184" text-anchor="middle" font-size="10.5" font-weight="700" fill="#087b82">Frozen</text>
+  <text x="450" y="197" text-anchor="middle" font-size="10.5" font-weight="700" fill="#087b82">draft</text>
+
+  <!-- Right panel: Independent Review (Goldfish) -->
+  <text x="490" y="36" font-size="12" font-weight="700" letter-spacing="1.5" fill="#087b82">REVIEW · DENY CONTEXT ON PURPOSE</text>
+  <rect x="482" y="50" width="388" height="330" rx="8" fill="#f4f6f7" stroke="#00adb5" stroke-width="1.6"/>
+
+  <!-- Blocked items -->
+  <rect x="504" y="72" width="344" height="58" rx="6" fill="#fdf2f2" stroke="#c96b6b" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="520" y="96" font-size="12.5" font-weight="700" fill="#8f2d2d">Withheld from the reviewer's desk</text>
+  <text x="520" y="116" font-size="12" fill="#8f2d2d">Drafting chat · prior reasoning · sibling reviews · prep excuses</text>
+
+  <!-- Allowed packet -->
+  <rect x="504" y="146" width="344" height="82" rx="6" fill="#ffffff" stroke="#00adb5" stroke-width="1.5"/>
+  <text x="520" y="170" font-size="13.5" font-weight="700" fill="#1e1e1e">Bounded review packet only</text>
+  <text x="520" y="192" font-size="12.5" fill="#5b6168">1. Frozen draft snapshot (exact file)</text>
+  <text x="520" y="212" font-size="12.5" fill="#5b6168">2. One narrow rubric + allowed source slice</text>
+
+  <rect x="504" y="246" width="344" height="46" rx="6" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.6"/>
+  <text x="520" y="274" font-size="13.5" font-weight="700" fill="#087b82">Fresh subagent ("Goldfish")</text>
+
+  <text x="504" y="320" font-size="12.5" fill="#1e1e1e">Reads what is on the page, not what you intended.</text>
+  <text x="504" y="340" font-size="12.5" fill="#5b6168">Returns quoted passages, source citations and gaps</text>
+  <text x="504" y="360" font-size="12.5" fill="#5b6168">without editing the file or approving the work.</text>
+</svg>

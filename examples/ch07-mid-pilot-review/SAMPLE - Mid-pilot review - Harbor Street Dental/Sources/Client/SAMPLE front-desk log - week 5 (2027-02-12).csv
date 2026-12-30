@@ -1,0 +1,39 @@
+visit_id,date,day,shift,forms_started,desk_minutes,retyped_fields,notes
+W5-001,2027-02-08,Monday,AM,1,14,2,
+W5-002,2027-02-08,Monday,AM,1,15,2,
+W5-003,2027-02-08,Monday,AM,1,13,2,
+W5-004,2027-02-08,Monday,AM,1,14,2,
+W5-005,2027-02-08,Monday,PM,1,15,2,
+W5-006,2027-02-08,Monday,PM,1,14,2,
+W5-007,2027-02-08,Monday,PM,1,16,3,local Medicaid plan manual entry
+W5-008,2027-02-08,Monday,PM,1,13,2,
+W5-009,2027-02-09,Tuesday,AM,1,14,2,
+W5-010,2027-02-09,Tuesday,AM,1,15,2,
+W5-011,2027-02-09,Tuesday,AM,1,13,2,
+W5-012,2027-02-09,Tuesday,AM,1,14,2,
+W5-013,2027-02-09,Tuesday,PM,1,15,2,
+W5-014,2027-02-09,Tuesday,PM,1,14,2,
+W5-015,2027-02-09,Tuesday,PM,1,15,3,
+W5-016,2027-02-10,Wednesday,AM,1,14,2,
+W5-017,2027-02-10,Wednesday,AM,1,13,2,
+W5-018,2027-02-10,Wednesday,AM,1,15,2,
+W5-019,2027-02-10,Wednesday,AM,1,14,2,
+W5-020,2027-02-10,Wednesday,PM,1,20,4,float from Northpark covering PM; fell back to paper sheet
+W5-021,2027-02-10,Wednesday,PM,1,19,4,float unsure how to link tablet submission to chart
+W5-022,2027-02-10,Wednesday,PM,1,21,5,float retyped medical history manually
+W5-023,2027-02-11,Thursday,AM,1,14,2,
+W5-024,2027-02-11,Thursday,AM,1,13,2,
+W5-025,2027-02-11,Thursday,AM,1,15,2,
+W5-026,2027-02-11,Thursday,AM,1,14,2,
+W5-027,2027-02-11,Thursday,PM,1,18,4,float covering PM; called morning staff to check routing
+W5-028,2027-02-11,Thursday,PM,1,19,4,local Medicaid plan manual entry; float covering PM
+W5-029,2027-02-11,Thursday,PM,1,,3,printer jam during insurance check; timer interrupted
+W5-030,2027-02-11,Thursday,PM,1,18,3,float covering PM
+W5-031,2027-02-12,Friday,AM,1,14,2,
+W5-032,2027-02-12,Friday,AM,1,15,2,
+W5-033,2027-02-12,Friday,AM,1,13,2,
+W5-034,2027-02-12,Friday,AM,1,14,2,
+W5-035,2027-02-12,Friday,PM,1,18,4,float covering PM; still no printed cheat sheet
+W5-036,2027-02-12,Friday,PM,1,17,3,float covering PM
+W5-037,2027-02-12,Friday,PM,1,19,4,float covering PM
+W5-038,2027-02-12,Friday,PM,1,17,3,float covering PM
