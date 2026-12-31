@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Single-task latency versus multi-stream throughput: running tasks one at a time leaves wall-clock gains modest because context setup and human review stay serial; packaging each task as a complete self-checked workflow lets independent streams run concurrently while human review shifts to short, verified decision gates</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+    <marker id="arrowAccent" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00adb5"/></marker>
+  </defs>
+  <rect width="920" height="440" fill="#ffffff"/>
+
+  <!-- Top Panel: Single-task serial stream -->
+  <text x="28" y="32" font-size="12" font-weight="700" letter-spacing="1.2" fill="#5b6168">SINGLE-STREAM LATENCY  ·  ONE TASK AT A TIME</text>
+  <rect x="26" y="44" width="868" height="106" rx="8" fill="#f6f7f8" stroke="#c8cdd2" stroke-width="1.3"/>
+
+  <!-- Task A -->
+  <rect x="44" y="66" width="86" height="42" rx="5" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.3"/>
+  <text x="87" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#087b82">Task A</text>
+  <text x="87" y="99" text-anchor="middle" font-size="10.5" fill="#5b6168">agent draft</text>
+  <rect x="134" y="66" width="118" height="42" rx="5" fill="#fff7e6" stroke="#c98a2e" stroke-width="1.4"/>
+  <text x="193" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7a4f0b">Human review</text>
+  <text x="193" y="99" text-anchor="middle" font-size="10.5" fill="#7a4f0b">check &amp; fix raw draft</text>
+
+  <!-- Arrow A->B -->
+  <line x1="255" y1="87" x2="282" y2="87" stroke="#5b6168" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Task B -->
+  <rect x="288" y="66" width="86" height="42" rx="5" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.3"/>
+  <text x="331" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#087b82">Task B</text>
+  <text x="331" y="99" text-anchor="middle" font-size="10.5" fill="#5b6168">agent draft</text>
+  <rect x="378" y="66" width="118" height="42" rx="5" fill="#fff7e6" stroke="#c98a2e" stroke-width="1.4"/>
+  <text x="437" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7a4f0b">Human review</text>
+  <text x="437" y="99" text-anchor="middle" font-size="10.5" fill="#7a4f0b">check &amp; fix raw draft</text>
+
+  <!-- Arrow B->C -->
+  <line x1="499" y1="87" x2="526" y2="87" stroke="#5b6168" stroke-width="1.6" marker-end="url(#arrow)"/>
+
+  <!-- Task C -->
+  <rect x="532" y="66" width="86" height="42" rx="5" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.3"/>
+  <text x="575" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#087b82">Task C</text>
+  <text x="575" y="99" text-anchor="middle" font-size="10.5" fill="#5b6168">agent draft</text>
+  <rect x="622" y="66" width="118" height="42" rx="5" fill="#fff7e6" stroke="#c98a2e" stroke-width="1.4"/>
+  <text x="681" y="84" text-anchor="middle" font-size="11.5" font-weight="700" fill="#7a4f0b">Human review</text>
+  <text x="681" y="99" text-anchor="middle" font-size="10.5" fill="#7a4f0b">check &amp; fix raw draft</text>
+
+  <!-- Waiting note -->
+  <text x="760" y="83" font-size="11.5" font-weight="700" fill="#5b6168">3 tasks done</text>
+  <text x="760" y="99" font-size="11" fill="#5b6168">long wall-clock wait</text>
+  <text x="44" y="134" font-size="11.5" fill="#5b6168">Faster drafting trims the teal boxes, yet context setup, back-and-forth fixes and serial review still dominate total time.</text>
+
+  <!-- Bottom Panel: Multi-stream throughput -->
+  <text x="28" y="182" font-size="12" font-weight="700" letter-spacing="1.2" fill="#087b82">MULTI-STREAM THROUGHPUT  ·  COMPLETE SELF-CHECKED WORKFLOWS IN PARALLEL</text>
+  <rect x="26" y="194" width="868" height="190" rx="8" fill="#f4f9f9" stroke="#00adb5" stroke-width="1.5"/>
+
+  <!-- Kickoff brief box -->
+  <rect x="44" y="218" width="114" height="138" rx="6" fill="#fff7e6" stroke="#c98a2e" stroke-width="1.4"/>
+  <text x="101" y="254" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4f0b">Brief &amp; scope</text>
+  <text x="101" y="274" text-anchor="middle" font-size="11" fill="#7a4f0b">written plan,</text>
+  <text x="101" y="290" text-anchor="middle" font-size="11" fill="#7a4f0b">dependencies,</text>
+  <text x="101" y="306" text-anchor="middle" font-size="11" fill="#7a4f0b">done criteria</text>
+  <text x="101" y="332" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7a4f0b">(human bookend)</text>
+
+  <!-- Fan-out arrows -->
+  <g stroke="#00adb5" stroke-width="1.6" fill="none" marker-end="url(#arrowAccent)">
+    <path d="M158,248 C176,248 180,232 198,232"/>
+    <path d="M158,282 L198,282"/>
+    <path d="M158,318 C176,318 180,332 198,332"/>
+  </g>
+
+  <!-- Parallel workflows -->
+  <!-- Row 1 -->
+  <rect x="204" y="212" width="290" height="40" rx="5" fill="#ffffff" stroke="#00adb5" stroke-width="1.4"/>
+  <text x="218" y="236" font-size="12" font-weight="700" fill="#1e1e1e">Task A</text>
+  <rect x="278" y="219" width="96" height="26" rx="4" fill="#e3f6f7" stroke="#00adb5" stroke-width="1"/>
+  <text x="326" y="236" text-anchor="middle" font-size="11" fill="#087b82">draft + sources</text>
+  <rect x="382" y="219" width="102" height="26" rx="4" fill="#eef1f2" stroke="#5b6168" stroke-width="1"/>
+  <text x="433" y="236" text-anchor="middle" font-size="11" fill="#1e1e1e">self-check pass</text>
+
+  <!-- Row 2 -->
+  <rect x="204" y="262" width="290" height="40" rx="5" fill="#ffffff" stroke="#00adb5" stroke-width="1.4"/>
+  <text x="218" y="286" font-size="12" font-weight="700" fill="#1e1e1e">Task B</text>
+  <rect x="278" y="269" width="96" height="26" rx="4" fill="#e3f6f7" stroke="#00adb5" stroke-width="1"/>
+  <text x="326" y="286" text-anchor="middle" font-size="11" fill="#087b82">draft + sources</text>
+  <rect x="382" y="269" width="102" height="26" rx="4" fill="#eef1f2" stroke="#5b6168" stroke-width="1"/>
+  <text x="433" y="286" text-anchor="middle" font-size="11" fill="#1e1e1e">self-check pass</text>
+
+  <!-- Row 3 -->
+  <rect x="204" y="312" width="290" height="40" rx="5" fill="#ffffff" stroke="#00adb5" stroke-width="1.4"/>
+  <text x="218" y="336" font-size="12" font-weight="700" fill="#1e1e1e">Task C</text>
+  <rect x="278" y="319" width="96" height="26" rx="4" fill="#e3f6f7" stroke="#00adb5" stroke-width="1"/>
+  <text x="326" y="336" text-anchor="middle" font-size="11" fill="#087b82">draft + sources</text>
+  <rect x="382" y="319" width="102" height="26" rx="4" fill="#eef1f2" stroke="#5b6168" stroke-width="1"/>
+  <text x="433" y="336" text-anchor="middle" font-size="11" fill="#1e1e1e">self-check pass</text>
+
+  <!-- Arrows into short serial review queue -->
+  <g stroke="#00adb5" stroke-width="1.6" fill="none" marker-end="url(#arrowAccent)">
+    <path d="M494,232 C516,232 520,256 540,264"/>
+    <path d="M494,282 L540,282"/>
+    <path d="M494,332 C516,332 520,308 540,300"/>
+  </g>
+
+  <!-- Serial Human Review Gate (Amdahl ceiling) -->
+  <rect x="546" y="218" width="194" height="138" rx="6" fill="#fff7e6" stroke="#c98a2e" stroke-width="1.6"/>
+  <text x="643" y="242" text-anchor="middle" font-size="12.5" font-weight="700" fill="#7a4f0b">Human decision queue</text>
+  <text x="643" y="260" text-anchor="middle" font-size="10.5" font-weight="700" fill="#a86812">(STILL SERIAL · AMDAHL CEILING)</text>
+  <rect x="562" y="272" width="48" height="28" rx="4" fill="#ffffff" stroke="#c98a2e" stroke-width="1.1"/>
+  <text x="586" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4f0b">A</text>
+  <rect x="619" y="272" width="48" height="28" rx="4" fill="#ffffff" stroke="#c98a2e" stroke-width="1.1"/>
+  <text x="643" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4f0b">B</text>
+  <rect x="676" y="272" width="48" height="28" rx="4" fill="#ffffff" stroke="#c98a2e" stroke-width="1.1"/>
+  <text x="700" y="290" text-anchor="middle" font-size="11" font-weight="700" fill="#7a4f0b">C</text>
+  <text x="643" y="321" text-anchor="middle" font-size="11" fill="#7a4f0b">Inspect verified evidence</text>
+  <text x="643" y="337" text-anchor="middle" font-size="11" fill="#7a4f0b">&amp; open questions only</text>
+
+  <!-- Right summary -->
+  <line x1="740" y1="287" x2="764" y2="287" stroke="#00adb5" stroke-width="1.8" marker-end="url(#arrowAccent)"/>
+  <text x="774" y="272" font-size="12" font-weight="700" fill="#087b82">Higher throughput</text>
+  <text x="774" y="290" font-size="11" fill="#1e1e1e">3 tasks finish in</text>
+  <text x="774" y="305" font-size="11" fill="#1e1e1e">roughly 1 cycle</text>
+
+  <!-- Bottom rule bar -->
+  <rect x="26" y="398" width="868" height="30" rx="5" fill="#eef1f2"/>
+  <text x="460" y="418" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e1e1e">Amdahl's limit: if serial human review takes 30% of effort, total speedup caps near 3.3x; shrink review time with self-checks first.</text>
+</svg>

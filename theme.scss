@@ -242,3 +242,11 @@ $callout-kinds: (
 // Right-hand list: hanging indent so wrapped section titles clear their numbers.
 #TOC > ul > li > a.nav-link { padding-left: calc(0.65rem + 1.9em); text-indent: -1.9em; }
 #TOC .header-section-number { color: #9aa0a6; display: inline-block; min-width: 1.9em; text-indent: 0; }
+
+// Separate adjacent footnote superscripts (e.g. 14, 15, 16 instead of 141516).
+a.footnote-ref + a.footnote-ref > sup::before {
+  content: ",\2009";
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 490" width="920" height="490" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Two axes of agent loops and automation: horizontal axis spans autonomy from human-gated to ungated; vertical axis spans memory across passes from carrying everything forward to wiping clean every pass, with the durable sweet spot carrying a short checked summary plus a hard test</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+  </defs>
+  <rect width="920" height="490" fill="#ffffff"/>
+
+  <!-- Column headers (Autonomy axis) -->
+  <text x="530" y="24" text-anchor="middle" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#5b6168">AUTONOMY AXIS (GATING SPECTRUM)  →</text>
+  <g font-size="11.5" font-weight="700" fill="#1e1e1e" text-anchor="middle">
+    <text x="275" y="48">Human-gated</text>
+    <text x="450" y="48">Agent-gated</text>
+    <text x="625" y="48">Self-gated</text>
+    <text x="800" y="48">Ungated</text>
+  </g>
+  <g font-size="10.5" fill="#5b6168" text-anchor="middle">
+    <text x="275" y="63">person approves each step</text>
+    <text x="450" y="63">second agent checks work</text>
+    <text x="625" y="63">agent decides when done</text>
+    <text x="800" y="63">runs until stopped</text>
+  </g>
+
+  <!-- Row bands (Memory axis) -->
+  <!-- Row 1: Carry everything -->
+  <rect x="26" y="76" width="868" height="104" rx="6" fill="#f7f8f9" stroke="#d5d9de" stroke-width="1.2"/>
+  <text x="42" y="114" font-size="12" font-weight="700" fill="#1e1e1e">Carry everything</text>
+  <text x="42" y="131" font-size="11" fill="#5b6168">full chat history stays</text>
+  <text x="42" y="146" font-size="11" fill="#5b6168">loaded; context rots</text>
+  <text x="42" y="161" font-size="11" fill="#5b6168">over long runs</text>
+
+  <!-- Row 2: Checked summary + hard test (sweet spot) -->
+  <rect x="26" y="190" width="868" height="114" rx="6" fill="#e9f7f8" stroke="#00adb5" stroke-width="1.7"/>
+  <text x="42" y="226" font-size="12" font-weight="700" fill="#087b82">Reset + checked</text>
+  <text x="42" y="242" font-size="12" font-weight="700" fill="#087b82">summary + test</text>
+  <text x="42" y="261" font-size="11" fill="#1e1e1e">durable state on disk;</text>
+  <text x="42" y="276" font-size="11" fill="#1e1e1e">fresh attention each</text>
+  <text x="42" y="291" font-size="11" fill="#1e1e1e">pass (sweet spot)</text>
+
+  <!-- Row 3: Wipe clean every pass -->
+  <rect x="26" y="314" width="868" height="104" rx="6" fill="#f7f8f9" stroke="#d5d9de" stroke-width="1.2"/>
+  <text x="42" y="350" font-size="12" font-weight="700" fill="#1e1e1e">Wipe clean</text>
+  <text x="42" y="366" font-size="12" font-weight="700" fill="#1e1e1e">every pass</text>
+  <text x="42" y="384" font-size="11" fill="#5b6168">full attention, no</text>
+  <text x="42" y="399" font-size="11" fill="#5b6168">memory; hard test only</text>
+
+  <!-- Vertical column dividers -->
+  <g stroke="#d5d9de" stroke-width="1">
+    <line x1="188" y1="76" x2="188" y2="418"/>
+    <line x1="362" y1="76" x2="362" y2="418"/>
+    <line x1="538" y1="76" x2="538" y2="418"/>
+    <line x1="712" y1="76" x2="712" y2="418"/>
+  </g>
+
+  <!-- Shadow-run safety line between Agent-gated and Self-gated -->
+  <line x1="538" y1="70" x2="538" y2="428" stroke="#c98a2e" stroke-width="2.2" stroke-dasharray="6 4"/>
+  <rect x="418" y="428" width="240" height="24" rx="4" fill="#fff7e6" stroke="#c98a2e" stroke-width="1.3"/>
+  <text x="538" y="444" text-anchor="middle" font-size="10.5" font-weight="700" fill="#7a4f0b">START LEFT OF HERE (SHADOW RUN)</text>
+
+  <!-- Plotted examples -->
+  <!-- Carry everything + Human-gated -->
+  <rect x="200" y="96" width="150" height="62" rx="5" fill="#ffffff" stroke="#5b6168" stroke-width="1.2"/>
+  <text x="275" y="118" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e1e1e">Interactive chat</text>
+  <text x="275" y="135" text-anchor="middle" font-size="10.5" fill="#5b6168">single long session</text>
+  <text x="275" y="149" text-anchor="middle" font-size="10.5" fill="#5b6168">or IDE inline edits</text>
+
+  <!-- Checked summary + Human-gated -->
+  <rect x="200" y="212" width="150" height="68" rx="5" fill="#ffffff" stroke="#00adb5" stroke-width="1.3"/>
+  <text x="275" y="233" text-anchor="middle" font-size="11.5" font-weight="700" fill="#087b82">Shadow-mode drafts</text>
+  <text x="275" y="250" text-anchor="middle" font-size="10.5" fill="#5b6168">newsletter draft, TriAgent</text>
+  <text x="275" y="264" text-anchor="middle" font-size="10.5" fill="#5b6168">triage, Friday pilot tally</text>
+
+  <!-- Checked summary + Agent-gated -->
+  <rect x="374" y="212" width="152" height="68" rx="5" fill="#ffffff" stroke="#00adb5" stroke-width="1.5"/>
+  <text x="450" y="233" text-anchor="middle" font-size="11.5" font-weight="700" fill="#087b82">Verified pipelines</text>
+  <text x="450" y="250" text-anchor="middle" font-size="10.5" fill="#5b6168">Ch 7 review panel, Sam's</text>
+  <text x="450" y="264" text-anchor="middle" font-size="10.5" fill="#5b6168">4-thread rollout, WaOps</text>
+
+  <!-- Checked summary + Self-gated -->
+  <rect x="550" y="212" width="150" height="68" rx="5" fill="#ffffff" stroke="#00adb5" stroke-width="1.3"/>
+  <text x="625" y="233" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e1e1e">Goal loops</text>
+  <text x="625" y="250" text-anchor="middle" font-size="10.5" fill="#5b6168">/goal &amp; /swarm with</text>
+  <text x="625" y="264" text-anchor="middle" font-size="10.5" fill="#5b6168">objective exit checks</text>
+
+  <!-- Wipe clean + Ungated -->
+  <rect x="724" y="332" width="156" height="68" rx="5" fill="#ffffff" stroke="#5b6168" stroke-width="1.3"/>
+  <text x="802" y="353" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e1e1e">Ralph loop</text>
+  <text x="802" y="370" text-anchor="middle" font-size="10.5" fill="#5b6168">fresh prompt each pass;</text>
+  <text x="802" y="384" text-anchor="middle" font-size="10.5" fill="#5b6168">safe only with hard tests</text>
+
+  <!-- Footer caption -->
+  <text x="26" y="476" font-size="11" fill="#5b6168">Move rightward on autonomy only after shadow runs prove stable checks; stay on the middle row so working context never rots.</text>
+</svg>

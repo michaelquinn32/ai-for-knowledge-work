@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 510" width="920" height="510" font-family="'Liberation Sans', Arimo, Arial, sans-serif">
+  <title>Parallel fan-out across ten supplier contracts: the main session stays clean for client advice; one brief with built-in quote verification dispatches ten isolated workers in parallel, each reading one contract and returning one verified row to a compact comparison table</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#5b6168"/></marker>
+    <marker id="arrowHint" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#00adb5"/></marker>
+  </defs>
+  <rect width="920" height="510" fill="#ffffff"/>
+
+  <!-- Main conversation -->
+  <rect x="26" y="148" width="196" height="154" rx="7" fill="#eef1f2" stroke="#5b6168" stroke-width="1.6"/>
+  <g text-anchor="middle">
+    <text x="124" y="182" font-size="14.5" font-weight="700" fill="#1e1e1e">Main session</text>
+    <text x="124" y="208" font-size="12" fill="#5b6168">client question,</text>
+    <text x="124" y="226" font-size="12" fill="#5b6168">prior advice,</text>
+    <text x="124" y="244" font-size="12" fill="#5b6168">decision criteria</text>
+    <text x="124" y="278" font-size="11" font-weight="700" fill="#087b82">never loads raw PDFs</text>
+  </g>
+
+  <!-- Brief + Self-check -->
+  <rect x="258" y="156" width="166" height="138" rx="7" fill="#e3f6f7" stroke="#00adb5" stroke-width="1.6"/>
+  <g text-anchor="middle">
+    <text x="341" y="186" font-size="14" font-weight="700" fill="#087b82">One workflow brief</text>
+    <text x="341" y="210" font-size="11.5" fill="#1e1e1e">extract renewal window,</text>
+    <text x="341" y="227" font-size="11.5" fill="#1e1e1e">notice period &amp; fee cap;</text>
+    <text x="341" y="249" font-size="11.5" font-weight="700" fill="#1e1e1e">self-check:</text>
+    <text x="341" y="266" font-size="11.5" fill="#5b6168">verbatim quote + section</text>
+    <text x="341" y="282" font-size="11.5" fill="#5b6168">or mark "not stated"</text>
+  </g>
+  <line x1="222" y1="225" x2="254" y2="225" stroke="#5b6168" stroke-width="1.8" marker-end="url(#arrow)"/>
+
+  <!-- Isolation wall -->
+  <line x1="454" y1="42" x2="454" y2="424" stroke="#9aa0a6" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="454" y="28" font-size="11" font-weight="700" letter-spacing="1.4" text-anchor="middle" fill="#6b7178">ISOLATED WORKERS  ·  ONE CONTRACT PER CONTEXT WINDOW</text>
+
+  <!-- Parallel workers -->
+  <g>
+    <rect x="492" y="64" width="206" height="74" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.5"/>
+    <rect x="492" y="188" width="206" height="74" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.5"/>
+    <rect x="492" y="336" width="206" height="74" rx="6" fill="#ffffff" stroke="#5b6168" stroke-width="1.5"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="595" y="92" font-size="13.5" font-weight="700" fill="#1e1e1e">Worker 1  ·  Contract 1</text>
+    <text x="595" y="112" font-size="11.5" fill="#5b6168">read + extract + verify quote</text>
+    <text x="595" y="128" font-size="10.5" fill="#087b82">runs in parallel</text>
+
+    <text x="595" y="216" font-size="13.5" font-weight="700" fill="#1e1e1e">Worker 2  ·  Contract 2</text>
+    <text x="595" y="236" font-size="11.5" fill="#5b6168">read + extract + verify quote</text>
+    <text x="595" y="252" font-size="10.5" fill="#087b82">runs in parallel</text>
+
+    <text x="595" y="305" font-size="22" fill="#9aa0a6">⋮</text>
+
+    <text x="595" y="364" font-size="13.5" font-weight="700" fill="#1e1e1e">Worker 10  ·  Contract 10</text>
+    <text x="595" y="384" font-size="11.5" fill="#5b6168">read + extract + verify quote</text>
+    <text x="595" y="400" font-size="10.5" fill="#087b82">runs in parallel</text>
+  </g>
+
+  <g stroke="#5b6168" stroke-width="1.7" fill="none" marker-end="url(#arrow)">
+    <path d="M424,202 C458,184 466,106 488,101"/>
+    <path d="M424,225 L488,225"/>
+    <path d="M424,248 C458,266 466,368 488,373"/>
+  </g>
+
+  <!-- Structured return table -->
+  <rect x="742" y="156" width="152" height="138" rx="7" fill="#fff7e6" stroke="#c98a2e" stroke-width="1.6"/>
+  <g text-anchor="middle">
+    <text x="818" y="186" font-size="14" font-weight="700" fill="#7a4f0b">Ten verified rows</text>
+    <text x="818" y="210" font-size="11.5" fill="#7a4f0b">supplier, notice days,</text>
+    <text x="818" y="227" font-size="11.5" fill="#7a4f0b">renewal cap, exact</text>
+    <text x="818" y="244" font-size="11.5" fill="#7a4f0b">clause &amp; page cite</text>
+    <text x="818" y="274" font-size="11" font-weight="700" fill="#a86812">one compact table</text>
+  </g>
+
+  <g stroke="#00adb5" stroke-width="1.8" fill="none" stroke-dasharray="6 4" marker-end="url(#arrowHint)">
+    <path d="M698,101 C724,106 728,176 738,196"/>
+    <path d="M698,225 L738,225"/>
+    <path d="M698,373 C724,368 728,274 738,254"/>
+  </g>
+
+  <!-- Return loop to main session -->
+  <path d="M818,294 L818,452 L124,452 L124,306" stroke="#00adb5" stroke-width="1.8" fill="none" stroke-dasharray="6 4" marker-end="url(#arrowHint)"/>
+  <rect x="270" y="438" width="400" height="28" rx="5" fill="#ffffff" stroke="#00adb5" stroke-width="1.2"/>
+  <text x="470" y="457" font-size="11.5" text-anchor="middle" fill="#087b82" font-weight="700">MAIN SESSION COMPARES THE ROWS AND WRITES CLIENT ADVICE</text>
+
+  <text x="460" y="494" font-size="11.5" text-anchor="middle" fill="#5b6168">Read-only fan-out keeps writes single-threaded: workers extract and check; one session synthesizes and decides.</text>
+</svg>
