@@ -1,6 +1,6 @@
-# Key concepts: the modern agent in plain terms
+# Key concepts
 
-The point of this chapter is to establish common terms for the rest of the book, especially if you have mostly encountered AI through a chat box. More experienced readers can skim familiar ground, though agreeing on what we mean by a tool, a skill or a workflow will still be useful. Later chapters deepen these ideas; here, we'll see how they fit together through one ordinary piece of work.
+This chapter explains the modern agent in plain terms and establishes common vocabulary for the rest of the book, especially if you have mostly encountered AI through a chat box. More experienced readers can skim familiar ground, though agreeing on what we mean by a tool, a skill or a workflow will still be useful. Later chapters deepen these ideas; here, we'll see how they fit together through one ordinary piece of work.
 
 ::: {.callout-note title="Sam's practice: meet Sam"}
 Sam Ellery is a fictional consultant who helps small practices sort out intake, scheduling and billing. You'll see a lot of Sam's work in this book, starting with the monthly client update below and growing from there. Whenever Sam works with an agent in a later chapter, I ran the work myself on sample files in the book's [GitHub repository](https://github.com/michaelquinn32/ai-for-knowledge-work), so you can run it too, with your own details in place of Sam's.

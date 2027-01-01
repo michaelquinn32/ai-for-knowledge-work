@@ -1,6 +1,6 @@
-# Key concepts: the modern agent in plain terms
+# Key concepts
 
-The point of this chapter is to establish common terms for the rest of the book, especially if you have mostly encountered AI through a chat box. More experienced readers can skim familiar ground, though agreeing on what we mean by a tool, a skill or a workflow will still be useful. Later chapters deepen these ideas; here, we'll see how they fit together through one ordinary piece of work.
+This chapter explains the modern agent in plain terms and establishes common vocabulary for the rest of the book, especially if you have mostly encountered AI through a chat box. More experienced readers can skim familiar ground, though agreeing on what we mean by a tool, a skill or a workflow will still be useful. Later chapters deepen these ideas; here, we'll see how they fit together through one ordinary piece of work.
 
 > **Sam's practice: meet Sam**
 >
