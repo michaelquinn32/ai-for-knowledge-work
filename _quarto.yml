@@ -31,8 +31,7 @@ book:
     - part: "Front matter"
       chapters:
         - index.qmd
-        - text: "Introduction: The future is management"
-          href: introduction.qmd
+        - introduction.qmd
     - part: "Part I: Core concepts"
       chapters:
         - key-concepts.qmd
